@@ -43,19 +43,23 @@ function ContactUs() {
 
     setIsLoading(true);
 
+    // EmailJS template variables se exact match kiya gaya hai
     const templateParams = {
+      first_name: formData.firstName,
+      last_name: formData.lastName,
       user_name: `${formData.firstName} ${formData.lastName}`,
       user_email: formData.email,
-      user_phone: formData.phoneNumber || "N/A",
+      phone_number: formData.phoneNumber,
+      user_phone: formData.phoneNumber,
       message: formData.message,
     };
 
     emailjs
       .send(
-        "service_ezu7fen",
-        "template_l30ocjw",
+        "service_j9ku9wv",
+        "template_8ghlfor",
         templateParams,
-        "0D_AHMz8LHFv3tVWw"
+        "AP0vkuX7KZDZIzWyo"
       )
       .then(() => {
         setStatus("🎉 Message sent successfully!");
@@ -87,7 +91,6 @@ function ContactUs() {
         </p>
 
         <form onSubmit={handleSubmit} className="space-y-5">
-
           <div className="grid md:grid-cols-2 gap-4">
             <input
               name="firstName"
@@ -120,9 +123,11 @@ function ContactUs() {
 
           <input
             name="phoneNumber"
+            type="tel"
             value={formData.phoneNumber}
             onChange={handleChange}
-            placeholder="Phone number"
+            placeholder="Phone number *"
+            required
             className="cd-input"
           />
 

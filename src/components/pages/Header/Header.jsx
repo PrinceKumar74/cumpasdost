@@ -24,10 +24,21 @@ const Header = () => {
     }`}>
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between h-16 gap-3">
-          {/* Logo */}
-          <Link to="/" className="flex items-center gap-3" aria-label="Go to home">
-            <img className="h-10 w-auto" src={logo} alt="Cumpas Dost" />
-          </Link>
+        <Link 
+  to="/" 
+  className="flex items-center gap-3 group" 
+  aria-label="Go to RootCodeAI home"
+>
+  <img 
+    className="h-14 w-16 sm:h-16 sm:w-20 object-contain shrink-0 transition-transform duration-200 group-hover:scale-105" 
+    src={logo} 
+    alt="RootCodeAI Logo" 
+  />
+  <span className="text-2xl sm:text-3xl font-bold tracking-tight text-slate-900 dark:text-white">
+    RootCode<span className="bg-gradient-to-r from-cyan-500 to-purple-600 bg-clip-text text-transparent">AI</span>
+  </span>
+</Link>
+
 
           {/* Desktop Navigation */}
           <nav className="hidden md:flex items-center">

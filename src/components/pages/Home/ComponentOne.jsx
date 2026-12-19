@@ -32,7 +32,7 @@ const ComponentOne = () => {
             <div className="mb-7 inline-flex items-center gap-2 rounded-full border border-indigo-100 bg-indigo-50 px-4 py-2">
               <span className="h-2 w-2 rounded-full bg-indigo-600" />
               <span className="text-xs font-bold uppercase tracking-[0.16em] text-indigo-700">
-                CUMPASDOST · PERFORMANCE AGENCY
+                ROOTCODEAI · PERFORMANCE AGENCY
               </span>
             </div>
 

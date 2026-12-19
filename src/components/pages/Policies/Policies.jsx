@@ -8,7 +8,7 @@ const Introduction = () => (
     <section className="mb-8">
       <h2 className="text-xl font-semibold text-[var(--cd-text)] mb-4">Introduction</h2>
       <p className="text-[var(--cd-muted)] leading-relaxed">
-        These Terms and Conditions ("Terms") govern the use of the website and services provided by CumpasDost.
+        These Terms and Conditions ("Terms") govern the use of the website and services provided by ROOTCODEAI.
         By accessing or using our website and services, you agree to comply with and be bound by these Terms.
         If you do not agree with these Terms, please refrain from using our website and services.
       </p>
@@ -18,10 +18,10 @@ const Introduction = () => (
       <h2 className="text-xl font-semibold text-[var(--cd-text)] mb-4">Contact Us</h2>
       <p className="text-[var(--cd-muted)] leading-relaxed">
         If you have any questions or concerns about our privacy policy, please contact us at{' '}
-        <a href="mailto:info@cumpasdost.com" className="cd-gradient-text hover:opacity-80">
-          info@cumpasdost.com
+        <a href="mailto:info@rootcode.com" className="cd-gradient-text hover:opacity-80">
+          info@rootcodeai.com
         </a>{' '}
-        or call us at <strong>+91 9990597240</strong>.
+        or call us at <strong>+917479572862</strong>.
       </p>
     </section>
   </div>
@@ -35,7 +35,7 @@ const Services = () => (
 
     <section className="mb-8">
       <p className="text-[var(--cd-muted)] leading-relaxed mb-4">
-        CumpasDost offers a comprehensive range of digital marketing services, including but not limited to:
+      ROOTCODEAI offers a comprehensive range of digital marketing services, including but not limited to:
       </p>
       <ul className="list-disc list-inside space-y-2 text-[var(--cd-muted)] mb-6">
         <li>Website Development</li>
@@ -53,10 +53,10 @@ const Services = () => (
       <h2 className="text-lg font-semibold text-[var(--cd-text)] mb-2">Contact Us</h2>
       <p className="text-[var(--cd-muted)] leading-relaxed">
         If you have any questions or concerns about our privacy policy, please contact us at{' '}
-        <a href="mailto:info@cumpasdost.com" className="cd-gradient-text hover:opacity-80">
-          info@cumpasdost.com
+        <a href="mailto:info@rootcodeai.com" className="cd-gradient-text hover:opacity-80">
+          info@rootcodeai.com
         </a>{' '}
-        or call us at <strong>+91 9990597240</strong>.
+        or call us at <strong>+91 7479572862</strong>.
       </p>
     </section>
   </div>
@@ -84,10 +84,10 @@ const Responsibilities = () => (
       <h2 className="text-lg font-semibold text-[var(--cd-text)] mb-2">Contact Us</h2>
       <p className="text-[var(--cd-muted)] leading-relaxed">
         If you have any questions or concerns about our privacy policy, please contact us at{' '}
-        <a href="mailto:info@cumpasdost.com" className="cd-gradient-text hover:opacity-80">
-          info@cumpasdost.com
+        <a href="mailto:info@rootcodeai.com" className="cd-gradient-text hover:opacity-80">
+          info@rootcodeai.com
         </a>{' '}
-        or call us at <strong>+91-2862</strong>.
+        or call us at <strong>+91-7479572862</strong>.
       </p>
     </section>
   </div>
@@ -99,7 +99,7 @@ const Payment = () => (
 
     <section className="mb-8">
       <p className="text-[var(--cd-muted)] leading-relaxed">
-        All payments for services rendered by CumpasDost are due according to the terms outlined in the individual service agreement or invoice. Payments must be made in full or as agreed, and failure to make timely payments may result in a suspension of services. Prices are subject to change, and you will be notified in advance of any price adjustments.
+        All payments for services rendered by ROOTCODEAI are due according to the terms outlined in the individual service agreement or invoice. Payments must be made in full or as agreed, and failure to make timely payments may result in a suspension of services. Prices are subject to change, and you will be notified in advance of any price adjustments.
       </p>
     </section>
 
@@ -107,10 +107,10 @@ const Payment = () => (
       <h2 className="text-lg font-semibold text-[var(--cd-text)] mb-2">Contact Us</h2>
       <p className="text-[var(--cd-muted)] leading-relaxed">
         If you have any questions or concerns about our privacy policy, please contact us at{' '}
-        <a href="mailto:info@cumpasdost.com" className="cd-gradient-text hover:opacity-80">
-          info@cumpasdost.com
+        <a href="mailto:info@rootcodeai.com" className="cd-gradient-text hover:opacity-80">
+          info@rootcodeai.com
         </a>{' '}
-        or call us at <strong>+91 9990597240</strong>.
+        or call us at <strong>+91 7479572862</strong>.
       </p>
     </section>
   </div>
@@ -122,7 +122,7 @@ const Confidentiality = () => (
 
     <section className="mb-8">
       <p className="text-gray-600 leading-relaxed">
-        CumpasDost is committed to maintaining the confidentiality of all client information. We will not disclose or share any sensitive or proprietary information without your consent, except where required by law. Both parties agree to maintain confidentiality regarding all aspects of the services and deliverables.
+      ROOTCODEAI is committed to maintaining the confidentiality of all client information. We will not disclose or share any sensitive or proprietary information without your consent, except where required by law. Both parties agree to maintain confidentiality regarding all aspects of the services and deliverables.
       </p>
     </section>
 
@@ -130,10 +130,10 @@ const Confidentiality = () => (
       <h2 className="text-lg font-semibold text-gray-700 mb-2">Contact Us</h2>
       <p className="text-gray-600 leading-relaxed">
         If you have any questions or concerns about our privacy policy, please contact us at{' '}
-        <a href="mailto:info@cumpasdost.com" className="text-blue-600 hover:underline">
-          info@cumpasdost.com
+        <a href="mailto:info@rootcodeai.com" className="text-blue-600 hover:underline">
+          info@rootcodeai.com
         </a>{' '}
-        or call us at <strong>+91 9990597240</strong>.
+        or call us at <strong>+91 7479572862</strong>.
       </p>
     </section>
   </div>
@@ -145,7 +145,7 @@ const Property = () => (
 
     <section className="mb-8">
       <p className="text-gray-600 leading-relaxed mb-4">
-        Upon full payment for services, the Client will retain ownership of the final deliverables, including but not limited to designs, content, and digital assets, unless otherwise agreed upon in writing. However, CumpasDost retains the right to use the Client's project for portfolio purposes or marketing materials, unless explicitly stated otherwise in the agreement.
+        Upon full payment for services, the Client will retain ownership of the final deliverables, including but not limited to designs, content, and digital assets, unless otherwise agreed upon in writing. However, rootcodeai retains the right to use the Client's project for portfolio purposes or marketing materials, unless explicitly stated otherwise in the agreement.
       </p>
     </section>
 
@@ -153,10 +153,10 @@ const Property = () => (
       <h2 className="text-lg font-semibold text-gray-700 mb-2">Contact Us</h2>
       <p className="text-gray-600 leading-relaxed">
         If you have any questions or concerns about our privacy policy, please contact us at{' '}
-        <a href="mailto:info@cumpasdost.com" className="text-blue-600 hover:underline">
-          info@cumpasdost.com
+        <a href="mailto:info@rootcodeai.com" className="text-blue-600 hover:underline">
+          info@rootcodeai.com
         </a>{' '}
-        or call us at <strong>+91-2862</strong>.
+        or call us at <strong>+91-7479572862</strong>.
       </p>
     </section>
   </div>
@@ -167,7 +167,7 @@ const Liability = () => (
 
     <section className="mb-8">
       <p className="text-gray-600 leading-relaxed mb-4">
-        While we strive to deliver exceptional services, CumpasDost does not guarantee specific outcomes, such as increased traffic, sales, or rankings, as results depend on various factors outside our control.
+        While we strive to deliver exceptional services, ROOTCODEAI does not guarantee specific outcomes, such as increased traffic, sales, or rankings, as results depend on various factors outside our control.
       </p>
       <p className="text-gray-600 leading-relaxed">
         Our liability for any claims arising out of the use of our services is limited to the total amount paid for the service that gave rise to the claim. We are not responsible for any indirect, incidental, or consequential damages.
@@ -178,10 +178,10 @@ const Liability = () => (
       <h2 className="text-lg font-semibold text-gray-700 mb-2">Contact Us</h2>
       <p className="text-gray-600 leading-relaxed">
         If you have any questions or concerns about our privacy policy, please contact us at{' '}
-        <a href="mailto:info@cumpasdost.com" className="text-blue-600 hover:underline">
-          info@cumpasdost.com
+        <a href="mailto:info@rootcodeai.com" className="text-blue-600 hover:underline">
+          info@rootcodeai.com
         </a>{' '}
-        or call us at <strong>+91 9990597240</strong>.
+        or call us at <strong>+91 7479572862</strong>.
       </p>
     </section>
   </div>
@@ -195,7 +195,7 @@ const Termination = () => (
         Both parties may terminate the agreement at any time with written notice. In the event of termination, the Client agrees to pay for all work completed up to the termination date.
       </p>
       <p className="text-gray-600 leading-relaxed">
-        CumpasDost reserves the right to terminate services immediately if the Client breaches any material term of the agreement.
+        ROOTCODEAI reserves the right to terminate services immediately if the Client breaches any material term of the agreement.
       </p>
     </section>
 
@@ -203,10 +203,10 @@ const Termination = () => (
       <h2 className="text-lg font-semibold text-gray-700 mb-2">Contact Us</h2>
       <p className="text-gray-600 leading-relaxed">
         If you have any questions or concerns about our privacy policy, please contact us at{' '}
-        <a href="mailto:info@cumpasdost.com" className="text-blue-600 hover:underline">
-          info@cumpasdost.com
+        <a href="mailto:info@rootcodeai.com" className="text-blue-600 hover:underline">
+          info@rootcodeai.com
         </a>{' '}
-        or call us at <strong>+91-2862</strong>.
+        or call us at <strong>+91-7479572862</strong>.
       </p>
     </section>
   </div>
@@ -217,7 +217,7 @@ const Amendments = () => (
 
     <section className="mb-8">
       <p className="text-gray-600 leading-relaxed">
-        CumpasDost reserves the right to modify or update these Terms at any time. The revised Terms will be posted on our website and will become effective upon publication. Clients are encouraged to review these Terms periodically to stay informed of any changes.
+        ROOTCODEAI reserves the right to modify or update these Terms at any time. The revised Terms will be posted on our website and will become effective upon publication. Clients are encouraged to review these Terms periodically to stay informed of any changes.
       </p>
     </section>
 
@@ -225,10 +225,10 @@ const Amendments = () => (
       <h2 className="text-lg font-semibold text-gray-700 mb-2">Contact Us</h2>
       <p className="text-gray-600 leading-relaxed">
         If you have any questions or concerns about our privacy policy, please contact us at{' '}
-        <a href="mailto:info@cumpasdost.com" className="text-blue-600 hover:underline">
-          info@cumpasdost.com
+        <a href="mailto:info@rootcodeai.com" className="text-blue-600 hover:underline">
+          info@rootcodeai.com
         </a>{' '}
-        or call us at <strong>+91 9990597240</strong>.
+        or call us at <strong>+91 7479572862</strong>.
       </p>
     </section>
   </div>
@@ -247,10 +247,10 @@ const Law = () => (
       <h2 className="text-lg font-semibold text-gray-700 mb-2">Contact Us</h2>
       <p className="text-gray-600 leading-relaxed">
         If you have any questions or concerns about our privacy policy, please contact us at{' '}
-        <a href="mailto:info@cumpasdost.com" className="text-blue-600 hover:underline">
-          info@cumpasdost.com
+        <a href="mailto:info@rootcodeai.com" className="text-blue-600 hover:underline">
+          info@rootcodeai.com
         </a>{' '}
-        or call us at <strong>+91-2862</strong>.
+        or call us at <strong>+91-7479572862</strong>.
       </p>
     </section>
   </div>

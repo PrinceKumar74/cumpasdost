@@ -31,7 +31,7 @@ const ComponentSeven = () => {
           </span>
           <h1 className="text-4xl md:text-5xl font-bold mt-4 leading-tight text-[var(--cd-text)]">
             The digital landscape is evolving. Are you ready to evolve with it? Let{" "}
-            <span className="cd-gradient-text">Cumpas Dost</span> guide you to success.
+            <span className="cd-gradient-text">ROOTCODEAI</span> guide you to success.
           </h1>
         </div>
 

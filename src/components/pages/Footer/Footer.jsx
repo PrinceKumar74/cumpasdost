@@ -23,7 +23,7 @@ const Footer = () => {
             Focused on driving your success and helping you outperform competitors with cutting-edge solutions.
           </p>
           <p className="text-[var(--cd-muted)]/80 text-xs mt-8">
-            Cumpas Dost Pvt Ltd © 2024. All Rights Reserved
+          © 2024 ROOTCODEAI. All Rights Reserved. | Powered by Cumpasdost Private Limited
           </p>
         </div>
 

@@ -101,7 +101,7 @@ function ComponentFive() {
           Why Choose Us?
         </h2>
        <p className="text-[var(--cd-muted)] max-w-5xl mx-auto" style={{ lineHeight: 1.6 }}>
-        Alongside being a service provider, Cumpasdost is your committed partner for success,
+        Alongside being a service provider, ROOTCODEAI is your committed partner for success,
         enabling you to outshine your competitors with the latest solutions. Your goals are a
         priority for us, and for that reason, we consistently evolve as a company. We are
         dedicated to accomplish everything with excellence so that surpassing expectations

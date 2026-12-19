@@ -66,7 +66,7 @@ const Footer = () => {
           <div className="flex space-x-3 mb-8">
             <a href="#" className="text-[var(--cd-muted)] hover:text-[var(--cd-text)] transition-colors p-2 rounded-full border border-[var(--cd-border)] hover:border-[var(--cd-text)]/30"><Linkedin className="h-5 w-5" /></a>
             <a
-              href="https://www.instagram.com/cumpasdost.private.limited?igsh=Z3VteDc0YXQ5cnI3"
+              href="https://www.instagram.com/rootcodeai_com?avpt=Z3VteDc0YXQ5cnI3"
               target="_blank"
               rel="noopener noreferrer"
               className="text-[var(--cd-muted)] hover:text-[var(--cd-text)] transition-colors p-2 rounded-full border border-[var(--cd-border)] hover:border-[var(--cd-text)]/30"

@@ -1,78 +1,49 @@
 import React from 'react';
+import { Link } from 'react-router-dom';
+import { ArrowUpRight } from 'lucide-react';
 import img1 from '../../../assets/marketingPics/main.png';
 
-// A reusable component for the statistic cards
-const StatCard = ({ value, label }) => (
-  <div className="cd-card p-6 text-center transform hover:-translate-y-1 transition-transform duration-300">
-    <p className="text-4xl lg:text-5xl font-bold text-[var(--cd-text)]">{value}</p>
-    <p className="text-sm text-[var(--cd-muted)] mt-2">{label}</p>
-  </div>
-);
+const focusAreas = [
+  { no: '01', title: 'Search & SEO', text: 'Build durable organic visibility through technical foundations and useful content.' },
+  { no: '02', title: 'Paid Acquisition', text: 'Structured campaigns with clear budgets, conversion tracking, and steady optimisation.' },
+  { no: '03', title: 'Analytics & Reporting', text: 'Straightforward reporting tied to leads, revenue, and cost — not vanity metrics.' },
+];
 
-// The main component built from the image
 export default function ComponentOne() {
   return (
-    <section className="font-sans">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 lg:py-24">
-
-        {/* --- Top Section: Header and Image --- */}
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
-          
-          {/* Left Column: Text Content */}
-          <div className="text-center lg:text-left">
-            <span className="inline-block cd-surface text-xs font-semibold px-3 py-1 rounded-full uppercase tracking-wider text-[var(--cd-muted)]">
-              Best Services
-            </span>
-            <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold mt-4 leading-tight text-[var(--cd-text)]">
-              Transforming Businesses with Data-Driven{" "}
-              <span className="cd-gradient-text">Marketing Excellence</span>
+    <section className="border-b border-[var(--rc-border)] bg-[var(--rc-surface)]">
+      <div className="rc-container py-16 lg:py-24">
+        <div className="grid gap-12 lg:grid-cols-12 lg:items-center">
+          <div className="lg:col-span-6">
+            <p className="rc-eyebrow">Digital Marketing / Overview</p>
+            <h1 className="rc-display mt-6 text-[clamp(2.5rem,5vw,4rem)]">
+              Marketing measured by what it delivers.
             </h1>
-            <p className="text-[var(--cd-muted)] mt-6 text-lg">
-              We are providing personalized digital marketing solutions to help your business grow online. From different digital marketing sections, we ensure to meet your expectations.
+            <p className="rc-lead mt-8">
+              We plan and run digital marketing programmes that connect the right audience to the right message — with transparent reporting and continuous optimisation.
             </p>
-          </div>
-
-          {/* Right Column: Image */}
-          <div className="w-full h-1/2">
-            <img 
-              src={img1}
-              alt="Data-driven marketing meeting" 
-              className="rounded-2xl shadow-2xl object-cover w-full h-full border border-black/5"
-              onError={(e) => { e.target.onerror = null; e.target.src='https://placehold.co/600x400/1a202c/ff0000?text=Image+Error'; }}
-            />
-          </div>
-        </div>
-
-        {/* --- Bottom Section: Achievements --- */}
-        <div className="cd-card rounded-2xl p-8 lg:p-12 mt-16 lg:mt-24">
-          <div className="grid grid-cols-1 lg:grid-cols-3 gap-12 items-start">
-            
-            {/* Left Column: Achievement Text */}
-            <div className="lg:col-span-1">
-               <span className="inline-block text-[var(--cd-muted)] text-sm font-semibold uppercase tracking-wider">
-                Our Achievement
-              </span>
-              <h2 className="text-3xl lg:text-4xl font-bold mt-2 text-[var(--cd-text)]">
-                Recognized Excellence, Proven Results
-              </h2>
-            </div>
-
-            {/* Middle Column: Description */}
-            <div className="lg:col-span-2 lg:pl-8">
-              <p className="text-[var(--cd-muted)] text-base leading-relaxed mt-2">
-                Our approaches meet massive growth to the business, whether it is increasing traffic, sales, value, or brand visibility in the market.
-              </p>
+            <div className="mt-10">
+              <Link to="/contact" className="rc-btn rc-btn-primary">
+                Request a marketing plan
+                <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
+              </Link>
             </div>
           </div>
 
-          {/* Statistics Grid */}
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 mt-12">
-            <StatCard value="95%" label="Delivery Success Rate" />
-            <StatCard value="3x" label="ROI on Ads" />
-            <StatCard value="200+" label="Successful Campaigns" />
+          <div className="border border-[var(--rc-border)] bg-[var(--rc-subtle)] p-2 sm:p-3 lg:col-span-6">
+            <img src={img1} alt="Marketing strategy discussion" className="w-full object-cover" />
           </div>
         </div>
 
+        <div className="mt-16 grid border-t border-l border-[var(--rc-border)] md:grid-cols-3">
+          {focusAreas.map((item) => (
+            <div key={item.no} className="border-r border-b border-[var(--rc-border)] bg-[var(--rc-paper)] p-8">
+              <span className="font-[var(--rc-font-mono)] text-xs text-[var(--rc-accent)]">{item.no}</span>
+              <h2 className="mt-6 text-lg font-semibold text-[var(--rc-ink)]">{item.title}</h2>
+              <p className="mt-2 text-sm leading-relaxed text-[var(--rc-text-secondary)]">{item.text}</p>
+            </div>
+          ))}
+        </div>
       </div>
     </section>
   );

@@ -19,7 +19,7 @@ function App() {
 
   return (
   <Router>
-    <div className="min-h-screen bg-[var(--cd-bg)] text-[var(--cd-text)]">
+    <div className="min-h-screen bg-[var(--rc-paper)] text-[var(--rc-text)]">
       <Header />
       <WhatsApp />
       <main className="min-h-[calc(100vh-4rem)]">
@@ -30,7 +30,7 @@ function App() {
               <>
                 <SeoHead
                   title="Web Design, Development & Digital Marketing"
-                  description="Campus Dost is a full-service digital agency offering web design, web development, branding, SEO and digital marketing."
+                  description="ROOTCODEAI is a full-service digital agency offering web design, web development, branding, SEO and digital marketing."
                   canonicalPath="/"
                 />
                 <Home />
@@ -44,7 +44,7 @@ function App() {
               <>
                 <SeoHead
                   title="Digital Marketing Services"
-                  description="Performance-focused digital marketing services: strategy, ads, social, and growth marketing with Campus Dost."
+                  description="Performance-focused digital marketing services: strategy, ads, social, and growth marketing with ROOTCODEAI."
                   canonicalPath="/services/digital-marketing"
                 />
                 <Marketing />
@@ -57,7 +57,7 @@ function App() {
               <>
                 <SeoHead
                   title="UI/UX Design Services"
-                  description="Modern UI/UX design for websites and apps—clean, conversion-friendly, and brand-aligned design by Campus Dost."
+                  description="Modern UI/UX design for websites and apps—clean, conversion-friendly, and brand-aligned design by ROOTCODEAI."
                   canonicalPath="/services/ui-ux-design"
                 />
                 <Design />
@@ -70,7 +70,7 @@ function App() {
               <>
                 <SeoHead
                   title="About Us"
-                  description="Learn about Campus Dost—our story, values, and how we help brands grow with design, development, and marketing."
+                  description="Learn about ROOTCODEAI—our story, values, and how we help brands grow with design, development, and marketing."
                   canonicalPath="/about"
                 />
                 <About />
@@ -96,7 +96,7 @@ function App() {
               <>
                 <SeoHead
                   title="Policies"
-                  description="Read Campus Dost policies, terms, and client responsibilities."
+                  description="Read ROOTCODEAI policies, terms, and client responsibilities."
                   canonicalPath="/policies"
                 />
                 <Policies />
@@ -122,7 +122,7 @@ function App() {
               <>
                 <SeoHead
                   title="Contact Us"
-                  description="Contact Campus Dost for web design, development, SEO and digital marketing. Get a quick quote and consultation."
+                  description="Contact ROOTCODEAI for web design, development, SEO and digital marketing. Get a quick quote and consultation."
                   canonicalPath="/contact"
                 />
                 <ContactUs />
@@ -135,7 +135,7 @@ function App() {
               <>
                 <SeoHead
                   title="Services"
-                  description="Explore Campus Dost services: web development, UI/UX design, SEO, and digital marketing."
+                  description="Explore ROOTCODEAI services: web development, UI/UX design, SEO, and digital marketing."
                   canonicalPath="/services"
                 />
                 <Services />
@@ -148,7 +148,7 @@ function App() {
               <>
                 <SeoHead
                   title="AI Solutions"
-                  description="AI-powered solutions and automation to help your business scale—built and integrated by Campus Dost."
+                  description="AI-powered solutions and automation to help your business scale—built and integrated by ROOTCODEAI."
                   canonicalPath="/ai"
                 />
                 <Ai />
@@ -164,3 +164,4 @@ function App() {
 }
 
 export default App
+

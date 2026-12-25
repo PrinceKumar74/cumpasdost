@@ -1,119 +1,59 @@
 import React from 'react';
+import { Search, Zap, ShieldCheck, Compass } from 'lucide-react';
 import picThree from '../../../assets/aboutPics/picThree.png';
-const OurValues = () => {
-  const values = [
-    {
-      icon: (
-        <div className="w-12 h-12 bg-teal-100 rounded-full flex items-center justify-center">
-          <svg className="w-6 h-6 text-teal-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-            <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
-          </svg>
-        </div>
-      ),
-      title: "Transparency",
-      description: "We believe in open communication and clear processes, ensuring trust and accountability in everything we do."
-    },
-    {
-      icon: (
-        <div className="w-12 h-12 bg-blue-100 rounded-full flex items-center justify-center">
-          <svg className="w-6 h-6 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-            <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M13 10V3L4 14h7v7l9-11h-7z" />
-          </svg>
-        </div>
-      ),
-      title: "Efficiency",
-      description: "We believe in open communication and clear processes, ensuring trust and accountability in everything we do."
-    },
-    {
-      icon: (
-        <div className="w-12 h-12 bg-pink-100 rounded-full flex items-center justify-center">
-          <svg className="w-6 h-6 text-pink-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-            <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z" />
-          </svg>
-        </div>
-      ),
-      title: "Respect",
-      description: "We believe in open communication and clear processes, ensuring trust and accountability in everything we do."
-    },
-    {
-      icon: (
-        <div className="w-12 h-12 bg-yellow-100 rounded-full flex items-center justify-center">
-          <svg className="w-6 h-6 text-yellow-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-            <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z" />
-          </svg>
-        </div>
-      ),
-      title: "Passion",
-      description: "We believe in open communication and clear processes, ensuring trust and accountability in everything we do."
-    }
-  ];
 
+const values = [
+  {
+    icon: Search,
+    title: 'Transparency',
+    description: 'Open communication, clear scopes, and honest reporting — so you always know what is happening and why.',
+  },
+  {
+    icon: Zap,
+    title: 'Efficiency',
+    description: 'Focused execution and sensible process that respect your time and budget without cutting corners on quality.',
+  },
+  {
+    icon: ShieldCheck,
+    title: 'Accountability',
+    description: 'We own our commitments from first brief through launch and follow-up, with defined review points along the way.',
+  },
+  {
+    icon: Compass,
+    title: 'Clarity of purpose',
+    description: 'Every decision is tied back to a business objective, not to what happens to be fashionable at the moment.',
+  },
+];
+
+const OurValues = () => {
   return (
-    <section className="w-full py-16 px-4">
-      <div className="max-w-7xl mx-auto">
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-center">
-          
-          {/* Left Image */}
-          <div className="order-2 lg:order-1 relative">
-            <div className="relative overflow-hidden rounded-3xl bg-gray-100 aspect-[4/5] border border-black/5 shadow-2xl">
-              {/* Placeholder for the team hands image */}
-              
-             <img 
-                src={picThree}
-                alt="Team hands coming together" 
-                className="w-full h-full object-cover"
-              />
-              
-             
-            </div>
-            
-            {/* Decorative elements */}
-            <div className="pointer-events-none absolute -top-4 -left-4 w-6 h-6 rounded-full opacity-30 cd-gradient"></div>
-            <div className="pointer-events-none absolute -bottom-6 -right-6 w-8 h-8 rounded-full opacity-30 bg-[linear-gradient(90deg,var(--cd-accent3),var(--cd-accent2))]"></div>
-          </div>
-          
-          {/* Right Content */}
-          <div className="order-1 lg:order-2 space-y-8">
-            {/* Badge */}
-            <div className="inline-block">
-              <span className="px-4 py-2 text-sm font-medium cd-surface rounded-full uppercase tracking-wider cd-gradient-text">
-                Our Values
-              </span>
-            </div>
-            
-            {/* Heading */}
-            <div className="space-y-4">
-              <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold text-[var(--cd-text)] leading-tight">
-                The Values that Drive Everything We Do
-              </h2>
-              <p className="text-[var(--cd-muted)] text-lg leading-relaxed">
-                We love what we do and have a lot of fun at work, but we're also deeply committed to our work.
-              </p>
-            </div>
-            
-            {/* Values Grid */}
-            <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
-              {values.map((value, index) => (
-                <div key={index} className="space-y-3 cd-card p-5">
-                  {/* Icon */}
-                  <div className="flex items-start">
-                    {value.icon}
-                  </div>
-                  
-                  {/* Title */}
-                  <h3 className="text-xl font-semibold text-[var(--cd-text)]">
-                    {value.title}
-                  </h3>
-                  
-                  {/* Description */}
-                  <p className="text-[var(--cd-muted)] text-sm leading-relaxed">
-                    {value.description}
-                  </p>
+    <section className="rc-section border-b border-[var(--rc-border)] bg-[var(--rc-paper)]">
+      <div className="rc-container grid gap-12 lg:grid-cols-12 lg:items-center lg:gap-16">
+        <div className="border border-[var(--rc-border)] bg-[var(--rc-subtle)] p-2 sm:p-3 lg:order-1 lg:col-span-5">
+          <img src={picThree} alt="Team working together" className="aspect-[4/5] w-full object-cover" />
+        </div>
+
+        <div className="lg:order-2 lg:col-span-7">
+          <p className="rc-eyebrow">Our values</p>
+          <h2 className="rc-display mt-6 text-[clamp(2rem,3.6vw,3rem)]">
+            The principles behind how we work
+          </h2>
+          <p className="mt-6 max-w-2xl text-[15px] leading-relaxed text-[var(--rc-text-secondary)]">
+            Good client work comes from disciplined habits, not slogans. These are the standards we hold ourselves to on every project.
+          </p>
+
+          <div className="mt-10 grid gap-px border border-[var(--rc-border)] bg-[var(--rc-border)] sm:grid-cols-2">
+            {values.map((value) => {
+              const Icon = value.icon;
+              return (
+                <div key={value.title} className="bg-[var(--rc-surface)] p-6">
+                  <Icon className="h-5 w-5 text-[var(--rc-accent)]" strokeWidth={1.5} aria-hidden="true" />
+                  <h3 className="mt-5 text-lg font-semibold text-[var(--rc-ink)]">{value.title}</h3>
+                  <p className="mt-2 text-sm leading-relaxed text-[var(--rc-text-secondary)]">{value.description}</p>
                 </div>
-              ))}
-            </div>
+              );
+            })}
           </div>
-          
         </div>
       </div>
     </section>

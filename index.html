@@ -16,6 +16,14 @@
   <link rel="canonical" href="https://www.rootcodeai.com" />
   <link rel="icon" type="image/png" href="/icon.png" />
 
+  <!-- Typography: Editorial Swiss system -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
   <!-- ================= GOOGLE ANALYTICS (GA4) ================= -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-VP7Y71CLWW"></script>
   <script>
@@ -72,6 +80,15 @@
       });
     };
 
+    // ✅ Primary CTA
+    window.trackCTA = function () {
+      gtag("event", "cta_click", { location: "hero" });
+    };
+
+    window.metaCTA = function () {
+      gtag("event", "contact_intent", { location: "hero" });
+    };
+
   </script>
 
   <!-- ================= SCHEMA ================= -->
@@ -81,7 +98,7 @@
     "@type": "Organization",
     "name": "rootcodeai",
     "url": "https://www.rootcodeai.com",
-    "logo": "https://www.rootcode.com/icon.png"
+    "logo": "https://www.rootcodeai.com/icon.png"
   }
   </script>
 

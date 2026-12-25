@@ -3,33 +3,21 @@ import PickOne from '../../../assets/aboutPics/picOne.png';
 
 export default function ComponentOne() {
   return (
-    <section className="font-sans py-16 px-4 sm:px-6 lg:px-8">
-      <div className="max-w-7xl mx-auto">
-        <div className="max-w-5xl mx-auto text-center">
-          {/* Subtitle */}
-          <p className="text-sm font-semibold uppercase tracking-wider cd-gradient-text">
-            YOUR RELIABLE OUTSOURCED IT PARTNER
-          </p>
-
-          {/* Main Headline */}
-          <h1 className="mt-4 text-3xl font-extrabold tracking-tight text-[var(--cd-text)] sm:text-4xl lg:text-5xl">
-            We Are A Creative Web Development Agency Dedicated To Crafting Stunning, User-Friendly Websites That Drive Results And Elevate Your Brand.
-          </h1>
-        </div>
-
-        {/* Image Section */}
-        <div className="mt-12">
-          <div className="max-w-5xl mx-auto">
-            <img
-              className="rounded-lg shadow-2xl w-full h-auto object-cover"
-              src={PickOne}
-              alt="Two people looking at code on a screen"
-              onError={(e) => {
-                e.target.onerror = null;
-                e.target.src = "https://placehold.co/1200x600/e2e8f0/4a5568?text=Image+Not+Found";
-              }}
-            />
-          </div>
+    <section className="border-b border-[var(--rc-border)] bg-[var(--rc-surface)]">
+      <div className="rc-container py-16 lg:py-24">
+        <p className="rc-eyebrow">About / ROOTCODEAI</p>
+        <h1 className="rc-display mt-6 max-w-4xl text-[clamp(2.5rem,5vw,4rem)]">
+          A digital agency built around clarity, craft, and results.
+        </h1>
+        <p className="rc-lead mt-8">
+          We design, build, and market websites and digital products for businesses that want work done properly — with clear communication and measurable outcomes.
+        </p>
+        <div className="mt-12 border border-[var(--rc-border)] bg-[var(--rc-subtle)] p-2 sm:p-3">
+          <img
+            className="w-full h-auto object-cover"
+            src={PickOne}
+            alt="Team reviewing a website design together"
+          />
         </div>
       </div>
     </section>

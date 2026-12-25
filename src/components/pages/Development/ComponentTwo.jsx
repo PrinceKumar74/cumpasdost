@@ -1,133 +1,74 @@
 import React from 'react';
+import { MonitorSmartphone, Smartphone, Globe, Wrench, Workflow, Layers } from 'lucide-react';
 
-// --- SVG Icon Components ---
-// Using generic icons based on the images provided.
-// You can replace these with your own SVG or <img> tags.
+const services = [
+  {
+    icon: MonitorSmartphone,
+    title: 'Web Apps',
+    description: 'Custom applications and internal platforms designed around the way your team and customers actually work.',
+    tech: ['REACT', 'ANGULAR', 'VUE', 'NODE.JS'],
+  },
+  {
+    icon: Smartphone,
+    title: 'Mobile Apps',
+    description: 'Cross-platform mobile products with consistent interfaces and dependable performance across devices.',
+    tech: ['REACT NATIVE', 'FLUTTER', 'IOS', 'ANDROID'],
+  },
+  {
+    icon: Globe,
+    title: 'Business Websites',
+    description: 'Fast, structured corporate and commerce websites with technical SEO and content management built in.',
+    tech: ['SHOPIFY', 'WORDPRESS', 'WOOCOMMERCE'],
+  },
+  {
+    icon: Wrench,
+    title: 'Maintenance & Testing',
+    description: 'Ongoing updates, quality assurance, and monitoring to keep your systems secure and reliable.',
+    tech: ['GIT', 'GITHUB', 'JIRA', 'DOCKER'],
+  },
+  {
+    icon: Workflow,
+    title: 'API & Integrations',
+    description: 'Clean APIs and integrations that connect your website with the tools your business already relies on.',
+    tech: ['GRAPHQL', 'POSTMAN', 'LARAVEL', 'DJANGO'],
+  },
+  {
+    icon: Layers,
+    title: 'Full-Stack Engineering',
+    description: 'Front-end, back-end, and cloud delivery handled as one coherent engineering effort.',
+    tech: ['FRONTEND', 'BACKEND', 'DEVOPS', 'CLOUD'],
+  },
+];
 
-const WebIcon = () => (
-  <svg xmlns="http://www.w3.org/2000/svg" className="h-8 w-8 text-orange-500" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
-    <path strokeLinecap="round" strokeLinejoin="round" d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
-  </svg>
-);
-
-const MobileIcon = () => (
-  <svg xmlns="http://www.w3.org/2000/svg" className="h-8 w-8 text-orange-500" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
-    <path strokeLinecap="round" strokeLinejoin="round" d="M12 18h.01M8 21h8a2 2 0 002-2V5a2 2 0 00-2-2H8a2 2 0 00-2 2v14a2 2 0 002 2z" />
-  </svg>
-);
-
-const WebsiteIcon = () => (
-    <svg xmlns="http://www.w3.org/2000/svg" className="h-8 w-8 text-orange-500" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
-        <path strokeLinecap="round" strokeLinejoin="round" d="M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9H3m9 9a9 9 0 01-9-9m9 9V3m0 18a9 9 0 009-9m-9 9a9 9 0 00-9-9" />
-    </svg>
-);
-
-const MaintenanceIcon = () => (
-    <svg xmlns="http://www.w3.org/2000/svg" className="h-8 w-8 text-orange-500" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
-        <path strokeLinecap="round" strokeLinejoin="round" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z" />
-        <path strokeLinecap="round" strokeLinejoin="round" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" />
-    </svg>
-);
-
-const AiIcon = () => (
-     <svg xmlns="http://www.w3.org/2000/svg" className="h-8 w-8 text-orange-500" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
-        <path strokeLinecap="round" strokeLinejoin="round" d="M5 12h14M12 5l7 7-7 7" />
-    </svg>
-);
-
-const SoftwareDevIcon = () => (
-    <svg xmlns="http://www.w3.org/2000/svg" className="h-8 w-8 text-orange-500" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
-        <path strokeLinecap="round" strokeLinejoin="round" d="M8 9l4-4 4 4m0 6l-4 4-4-4" />
-    </svg>
-);
-
-
-// --- Main Component ---
 export default function ComponentTwo() {
-  // Data for the service cards, based on the provided images.
-  const services = [
-    {
-      Icon: WebIcon,
-      title: 'Web Apps',
-      description: 'From complex applications to bespoke platforms, we deliver high-performance systems that align with your goals and fuel your business growth.',
-      tech: ['REACT', 'ANGULAR', 'VUE', 'HTML5', 'CSS'],
-    },
-    {
-      Icon: MobileIcon,
-      title: 'Mobile Apps',
-      description: 'From complex applications to bespoke platforms, we deliver high-performance systems that align with your goals and fuel your business growth.',
-      tech: ['IOS', 'ANDROID', 'REACT NATIVE', 'FLUTTER', 'KOTLIN'],
-    },
-    {
-      Icon: WebsiteIcon,
-      title: 'Business Websites',
-      description: 'From complex applications to bespoke platforms, we deliver high-performance systems that align with your goals and fuel your business growth.',
-      tech: ['SHOPIFY', 'WORDPRESS', 'DRUPAL', 'WOOCOMMERCE'],
-    },
-    {
-      Icon: MaintenanceIcon,
-      title: 'Maintenance and Testing',
-      description: 'From complex applications to bespoke platforms, we deliver high-performance systems that align with your goals and fuel your business growth.',
-      tech: ['GIT', 'GITHUB', 'JIRA', 'DOCKER'],
-    },
-    {
-      Icon: AiIcon,
-      title: 'AI MODAL',
-      description: 'From complex applications to bespoke platforms, we deliver high-performance systems that align with your goals and fuel your business growth.',
-      tech: ['GRAPHQL', 'POSTMAN', 'LARAVEL', 'NODE.JS', 'DJANGO'],
-    },
-    {
-      Icon: SoftwareDevIcon,
-      title: 'Software Development',
-      description: 'From complex applications to bespoke platforms, we deliver high-performance systems that align with your goals and fuel your business growth.',
-      tech: ['FRONTEND', 'BACKEND', 'FULL STACK', 'DEVOPS', 'CLOUD'],
-    },
-  ];
-
   return (
-    <section className="font-sans py-16 sm:py-24 px-4 sm:px-6 lg:px-8">
-      <div className="max-w-7xl mx-auto text-center">
-        
-        {/* Header Section */}
-        <div className="mb-12">
-          <span className="cd-gradient-text border border-[var(--cd-border)] rounded-full px-4 py-1 text-sm font-semibold tracking-wider cd-surface">
-            SERVICES
-          </span>
-          <h2 className="mt-4 text-3xl sm:text-4xl md:text-5xl font-bold text-[var(--cd-text)]">
-            What we can do for you
+    <section className="rc-section border-t border-[var(--rc-border)] bg-[var(--rc-paper)]">
+      <div className="rc-container">
+        <div className="border-b border-[var(--rc-border)] pb-12">
+          <p className="rc-eyebrow">Engineering services</p>
+          <h2 className="rc-display mt-5 max-w-3xl text-[clamp(2rem,3.6vw,3rem)]">
+            What we can build and support
           </h2>
-          <p className="mt-4 max-w-2xl mx-auto text-lg text-[var(--cd-muted)]">
-            From new digital projects to process optimization and support, we partner with businesses to deliver impactful results.
+          <p className="rc-lead mt-5">
+            From new digital products to process optimisation and long-term support, we partner with businesses to deliver dependable engineering.
           </p>
         </div>
 
-        {/* Services Grid */}
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-8 text-left">
-          {services.map((service, index) => (
-            <div key={index} className="cd-card p-8 rounded-2xl flex flex-col shadow-lg">
-              {/* Icon */}
-              <div className="cd-gradient p-4 rounded-xl self-start mb-6 text-white shadow-lg shadow-indigo-600/15">
-                <service.Icon className="text-white" />
-              </div>
-              
-              {/* Card Content */}
-              <h3 className="text-2xl font-bold mb-2 text-[var(--cd-text)]">{service.title}</h3>
-              <p className="text-sm font-semibold tracking-widest text-[var(--cd-muted)] mb-4">DEV & SUPPORT</p>
-              <p className="text-[var(--cd-muted)] mb-6 flex-grow">{service.description}</p>
-              
-              {/* Tech Stack */}
-              <div className="flex flex-wrap items-center gap-x-4 gap-y-2 text-sm text-[var(--cd-muted)]">
-                {service.tech.map((tech, i) => (
-                  <React.Fragment key={i}>
-                    <span>{tech}</span>
-                    {i < service.tech.length - 1 && <span className="cd-gradient-text">&bull;</span>}
-                  </React.Fragment>
-                ))}
-              </div>
-            </div>
-          ))}
+        <div className="mt-12 grid gap-px border border-[var(--rc-border)] bg-[var(--rc-border)] md:grid-cols-2">
+          {services.map((service) => {
+            const Icon = service.icon;
+            return (
+              <article key={service.title} className="flex flex-col bg-[var(--rc-surface)] p-8 lg:p-10">
+                <Icon className="h-7 w-7 text-[var(--rc-ink)]" strokeWidth={1.5} aria-hidden="true" />
+                <h3 className="mt-7 text-xl font-semibold text-[var(--rc-ink)]">{service.title}</h3>
+                <p className="mt-3 flex-1 text-sm leading-relaxed text-[var(--rc-text-secondary)]">{service.description}</p>
+                <div className="mt-8 flex flex-wrap gap-x-4 gap-y-2 border-t border-[var(--rc-border)] pt-5 font-[var(--rc-font-mono)] text-[11px] uppercase tracking-[0.08em] text-[var(--rc-text-muted)]">
+                  {service.tech.map((item) => <span key={item}>{item}</span>)}
+                </div>
+              </article>
+            );
+          })}
         </div>
-
       </div>
     </section>
   );

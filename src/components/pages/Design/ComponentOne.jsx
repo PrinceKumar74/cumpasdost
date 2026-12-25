@@ -1,67 +1,39 @@
 import React from 'react';
+import { Link } from 'react-router-dom';
+import { ArrowUpRight } from 'lucide-react';
 import img1 from '../../../assets/design/done.png';
 import img2 from '../../../assets/design/dtwo.png';
-// SVG Icon for the "Best Services" badge
-const CheckIcon = () => (
-  <svg
-    xmlns="http://www.w3.org/2000/svg"
-    className="h-4 w-4 mr-1.5 inline-block"
-    viewBox="0 0 20 20"
-    fill="currentColor"
-  >
-    <path
-      fillRule="evenodd"
-      d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"
-      clipRule="evenodd"
-    />
-  </svg>
-);
-
 
 export default function ComponentOne() {
   return (
-    <section className="w-full flex items-center justify-center font-sans p-4 sm:p-8 py-16">
-      <div className="max-w-7xl w-full">
-        {/* Header Section */}
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 items-center mb-8 md:mb-12">
-          <div className="space-y-6">
-            <span className="text-xs font-semibold cd-surface text-[var(--cd-muted)] py-1 px-3 rounded-full inline-flex items-center">
-               BEST SERVICES
-            </span>
-            <h1 className="text-4xl sm:text-5xl md:text-6xl font-bold tracking-tight text-[var(--cd-text)]">
-              Empower Your Business <br /> with{' '}
-              <span className="cd-gradient-text">Innovative Designs</span>
+    <section className="border-b border-[var(--rc-border)] bg-[var(--rc-surface)]">
+      <div className="rc-container py-16 lg:py-24">
+        <div className="grid gap-10 lg:grid-cols-12 lg:items-end">
+          <div className="lg:col-span-7">
+            <p className="rc-eyebrow">UI/UX Design / Overview</p>
+            <h1 className="rc-display mt-6 text-[clamp(2.5rem,5vw,4rem)]">
+              Considered design that makes the complex feel simple.
             </h1>
           </div>
-          <div className="lg:pl-8">
-            <p className="text-[var(--cd-muted)] text-base sm:text-lg leading-relaxed">
-              Get complete custom tailored design that brings your ideas to life and help you reach to the customer eyes. We make designs which are eye catching, innovative and always fresh.
-            </p>
+          <p className="rc-lead lg:col-span-5">
+            We design websites, interfaces, and brand materials from a clear system — built around how people actually use them and what your business needs them to do.
+          </p>
+        </div>
+
+        <div className="mt-12 grid gap-6 md:grid-cols-2">
+          <div className="border border-[var(--rc-border)] bg-[var(--rc-subtle)] p-2">
+            <img src={img1} alt="Design colour and material swatches" className="w-full object-cover" />
+          </div>
+          <div className="border border-[var(--rc-border)] bg-[var(--rc-subtle)] p-2">
+            <img src={img2} alt="Design portfolio displayed on a desktop screen" className="w-full object-cover" />
           </div>
         </div>
 
-        {/* Image Section */}
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-8">
-          {/* Left Image: Swatches */}
-          <div className="cd-card p-4 rounded-xl shadow-lg">
-            <img
-              src= {img1}
-              alt="Fabric and wood color swatches"
-              className="w-full h-full object-cover rounded-lg"
-              onError={(e) => { e.target.onerror = null; e.target.src = 'https://placehold.co/600x400/2d2d2d/ffffff?text=Color+Swatches'; }}
-            />
-          </div>
-
-          {/* Right Image: Computer Setup */}
-          <div className="cd-card p-4 rounded-xl shadow-lg relative overflow-hidden">
-             <div className="absolute inset-0 cd-gradient blur-3xl z-0 opacity-20"></div>
-            <img
-              src= {img2}
-              alt="Desktop computer with design portfolio on screen"
-              className="w-full h-full object-cover rounded-lg relative z-10"
-              onError={(e) => { e.target.onerror = null; e.target.src = 'https://placehold.co/600x400/9d34da/ffffff?text=Design+Portfolio'; }}
-            />
-          </div>
+        <div className="mt-10">
+          <Link to="/contact" className="rc-btn rc-btn-primary">
+            Discuss a design project
+            <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
+          </Link>
         </div>
       </div>
     </section>

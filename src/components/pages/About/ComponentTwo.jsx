@@ -1,69 +1,27 @@
 import React from 'react';
 
+const disciplines = [
+  { no: '01', name: 'Strategy', text: 'Research, positioning, and defined success measures.' },
+  { no: '02', name: 'Design', text: 'Interfaces and identities built on a clear system.' },
+  { no: '03', name: 'Engineering', text: 'Reliable, accessible, and maintainable implementation.' },
+  { no: '04', name: 'Growth', text: 'Search, content, and campaigns tied to real demand.' },
+];
+
 const ComponentTwo = () => {
   return (
-    <section className="w-full py-16 px-4">
-      <div className="max-w-7xl mx-auto">
-        {/* Header Text */}
-        <div className="text-center mb-12">
-          <h2 className="text-lg md:text-xl text-[var(--cd-muted)] font-medium">
-            Trusted by 10,000+ companies around the world
-          </h2>
-        </div>
-        
-        {/* Company Logos */}
-        <div className="flex flex-wrap justify-center items-center gap-8 md:gap-12 lg:gap-16">
-          {/* Google */}
-          <div className="flex items-center justify-center h-12 md:h-16">
-            <span className="text-2xl md:text-3xl font-normal text-gray-700 tracking-tight">
-              Google
-            </span>
-          </div>
-          
-          {/* Facebook */}
-          <div className="flex items-center justify-center h-12 md:h-16">
-            <span className="text-2xl md:text-3xl font-normal text-gray-700 tracking-tight lowercase">
-              facebook
-            </span>
-          </div>
-          
-          {/* YouTube */}
-          <div className="flex items-center justify-center h-12 md:h-16">
-            <div className="flex items-center space-x-2">
-              <div className="w-8 h-6 bg-red-600 rounded-sm flex items-center justify-center">
-                <div className="w-0 h-0 border-l-[6px] border-l-white border-t-[4px] border-t-transparent border-b-[4px] border-b-transparent ml-1"></div>
-              </div>
-              <span className="text-2xl md:text-3xl font-normal text-gray-700 tracking-tight">
-                YouTube
-              </span>
+    <section className="border-b border-[var(--rc-border)] bg-[var(--rc-paper)]">
+      <div className="rc-container py-12 lg:py-16">
+        <p className="font-[var(--rc-font-mono)] text-[11px] uppercase tracking-[0.14em] text-[var(--rc-text-muted)]">
+          How we are organised
+        </p>
+        <div className="mt-6 grid border-t border-l border-[var(--rc-border)] sm:grid-cols-2 lg:grid-cols-4">
+          {disciplines.map((item) => (
+            <div key={item.no} className="border-r border-b border-[var(--rc-border)] bg-[var(--rc-surface)] p-6">
+              <span className="font-[var(--rc-font-mono)] text-xs text-[var(--rc-accent)]">{item.no}</span>
+              <h2 className="mt-4 text-base font-semibold text-[var(--rc-ink)]">{item.name}</h2>
+              <p className="mt-2 text-sm leading-relaxed text-[var(--rc-text-secondary)]">{item.text}</p>
             </div>
-          </div>
-          
-          {/* Pinterest */}
-          <div className="flex items-center justify-center h-12 md:h-16">
-            <div className="flex items-center space-x-2">
-              <div className="w-6 h-6 bg-red-500 rounded-full flex items-center justify-center">
-                <span className="text-white text-sm font-bold">P</span>
-              </div>
-              <span className="text-2xl md:text-3xl font-normal text-gray-700 tracking-tight">
-                Pinterest
-              </span>
-            </div>
-          </div>
-          
-          {/* Twitch */}
-          <div className="flex items-center justify-center h-12 md:h-16">
-            <span className="text-2xl md:text-3xl font-bold text-gray-700 tracking-tight lowercase">
-              twitch
-            </span>
-          </div>
-          
-          {/* Webflow */}
-          <div className="flex items-center justify-center h-12 md:h-16">
-            <span className="text-2xl md:text-3xl font-normal text-gray-700 tracking-tight lowercase italic">
-              webflow
-            </span>
-          </div>
+          ))}
         </div>
       </div>
     </section>

@@ -1,14 +1,14 @@
-
 import React from "react";
-import { useNavigate } from "react-router-dom";
-import {
-  ArrowUpRight,
-  BarChart3,
-  Target,
-  TrendingUp,
-  MousePointerClick,
-  CheckCircle2,
-} from "lucide-react";
+import { useNavigate, Link } from "react-router-dom";
+import { ArrowUpRight } from "lucide-react";
+
+const capabilities = [
+  { no: "01", title: "Web Development", note: "Fast, maintainable applications", to: "/services/web-development" },
+  { no: "02", title: "UI/UX Design", note: "Clear, conversion-led interfaces", to: "/services/ui-ux-design" },
+  { no: "03", title: "Digital Marketing", note: "Measurable acquisition & ROI", to: "/services/digital-marketing" },
+  { no: "04", title: "SEO", note: "Durable organic visibility", to: "/services/seo" },
+  { no: "05", title: "AI Solutions", note: "Practical workflow automation", to: "/ai" },
+];
 
 const ComponentOne = () => {
   const navigate = useNavigate();
@@ -20,219 +20,84 @@ const ComponentOne = () => {
   };
 
   return (
-    <section className="relative overflow-hidden bg-white">
-      {/* Hero Section */}
-      <div className="mx-auto max-w-7xl px-5 sm:px-8 lg:px-10">
-
-        <div className="grid min-h-[680px] items-center gap-16 py-20 lg:grid-cols-2 lg:py-24">
-
-          {/* Left Content */}
-          <div className="max-w-2xl">
-
-            <div className="mb-7 inline-flex items-center gap-2 rounded-full border border-indigo-100 bg-indigo-50 px-4 py-2">
-              <span className="h-2 w-2 rounded-full bg-indigo-600" />
-              <span className="text-xs font-bold uppercase tracking-[0.16em] text-indigo-700">
-                ROOTCODEAI · PERFORMANCE AGENCY
-              </span>
-            </div>
-
-            <h1 className="text-4xl font-bold leading-[1.15] tracking-tight text-gray-950 sm:text-5xl lg:text-[64px]">
-              Turn Your Ad Spend Into
-              <span className="block text-indigo-600">
-                Real Business Growth.
-              </span>
+    <section className="border-b border-[var(--rc-border)] bg-[var(--rc-surface)]">
+      <div className="rc-container">
+        <div className="grid gap-12 py-16 lg:grid-cols-12 lg:gap-16 lg:py-24">
+          {/* Left: editorial headline */}
+          <div className="lg:col-span-7">
+            <p className="rc-eyebrow">01 / Full-service digital agency</p>
+            <h1 className="rc-display mt-8 max-w-3xl text-[clamp(2.5rem,5vw,4.25rem)]">
+              Digital work built to be useful, durable, and measurable.
             </h1>
-
-            <p className="mt-7 max-w-xl text-base leading-8 text-gray-600 sm:text-lg">
-              We help ambitious businesses scale with data-driven PPC
-              campaigns, performance marketing, and conversion-focused
-              digital strategies.
+            <p className="rc-lead mt-8">
+              ROOTCODEAI partners with growing businesses on web design, engineering, search, and performance marketing — delivered with clear strategy, honest reporting, and attention to detail.
             </p>
 
-            {/* Features */}
-            <div className="mt-8 flex flex-wrap gap-x-7 gap-y-4">
-              {[
-                "Google Ads Management",
-                "Meta Ads Campaigns",
-                "ROI Focused Strategy",
-              ].map((item) => (
-                <div key={item} className="flex items-center gap-2">
-                  <CheckCircle2 className="h-4 w-4 text-indigo-600" />
-                  <span className="text-sm font-medium text-gray-700">
-                    {item}
-                  </span>
-                </div>
-              ))}
+            <div className="mt-10 flex flex-col gap-3 sm:flex-row">
+              <button type="button" onClick={handlePrimary} className="rc-btn rc-btn-primary">
+                Start a project
+                <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
+              </button>
+              <Link to="/services" className="rc-btn rc-btn-secondary">
+                Explore our services
+                <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
+              </Link>
             </div>
 
-            {/* CTA */}
-            <div className="mt-10 flex flex-col gap-4 sm:flex-row">
-              <button
-                onClick={handlePrimary}
-                className="inline-flex items-center justify-center gap-3 rounded-lg bg-indigo-600 px-7 py-4 text-sm font-semibold text-white transition-colors hover:bg-indigo-700"
-              >
-                Let's Grow Your Business
-                <ArrowUpRight size={18} />
-              </button>
-
-              <button
-                onClick={() => navigate("/services")}
-                className="inline-flex items-center justify-center gap-3 rounded-lg border border-gray-300 px-7 py-4 text-sm font-semibold text-gray-900 transition-colors hover:border-indigo-600 hover:text-indigo-600"
-              >
-                Explore Our Services
-                <ArrowUpRight size={18} />
-              </button>
-            </div>
-
-            <p className="mt-5 text-xs text-gray-500">
-              Strategy-driven marketing. Measurable business results.
+            <p className="mt-6 font-[var(--rc-font-mono)] text-[11px] uppercase tracking-[0.1em] text-[var(--rc-text-muted)]">
+              Strategy-led · Built for performance · Direct communication
             </p>
           </div>
 
-          {/* Right Content - Static PPC Dashboard */}
-          <div className="relative">
-
-            <div className="rounded-2xl border border-gray-200 bg-white p-5 shadow-xl shadow-gray-200/50 sm:p-8">
-
-              <div className="flex items-center justify-between border-b border-gray-100 pb-6">
-                <div>
-                  <p className="text-sm font-semibold text-gray-900">
-                    Campaign Overview
-                  </p>
-                  <p className="mt-1 text-xs text-gray-500">
-                    Performance Marketing Dashboard
-                  </p>
-                </div>
-
-                <span className="rounded-md bg-green-50 px-3 py-1.5 text-xs font-semibold text-green-700">
-                  Campaign Active
+          {/* Right: structured capability index */}
+          <div className="lg:col-span-5">
+            <div className="border border-[var(--rc-border)]">
+              <div className="flex items-center justify-between border-b border-[var(--rc-border)] bg-[var(--rc-subtle)] px-6 py-4">
+                <span className="font-[var(--rc-font-mono)] text-[11px] font-medium uppercase tracking-[0.14em] text-[var(--rc-text-muted)]">
+                  Capabilities
                 </span>
+                <span className="font-[var(--rc-font-mono)] text-[11px] text-[var(--rc-text-muted)]">05</span>
               </div>
-
-              {/* Dashboard Metrics */}
-              <div className="grid grid-cols-2 gap-4 py-7">
-
-                <div className="rounded-xl bg-gray-50 p-5">
-                  <div className="mb-4 flex h-10 w-10 items-center justify-center rounded-lg bg-indigo-100 text-indigo-600">
-                    <Target size={20} />
-                  </div>
-                  <p className="text-xs font-medium text-gray-500">
-                    Campaign Reach
-                  </p>
-                  <h3 className="mt-2 text-2xl font-bold text-gray-950">
-                    Targeted
-                  </h3>
-                  <p className="mt-1 text-xs text-gray-500">
-                    Audience-focused
-                  </p>
-                </div>
-
-                <div className="rounded-xl bg-gray-50 p-5">
-                  <div className="mb-4 flex h-10 w-10 items-center justify-center rounded-lg bg-green-100 text-green-600">
-                    <TrendingUp size={20} />
-                  </div>
-                  <p className="text-xs font-medium text-gray-500">
-                    Growth Strategy
-                  </p>
-                  <h3 className="mt-2 text-2xl font-bold text-gray-950">
-                    ROI First
-                  </h3>
-                  <p className="mt-1 text-xs text-gray-500">
-                    Performance focused
-                  </p>
-                </div>
-
-                <div className="rounded-xl bg-gray-50 p-5">
-                  <div className="mb-4 flex h-10 w-10 items-center justify-center rounded-lg bg-orange-100 text-orange-600">
-                    <MousePointerClick size={20} />
-                  </div>
-                  <p className="text-xs font-medium text-gray-500">
-                    Ad Optimization
-                  </p>
-                  <h3 className="mt-2 text-2xl font-bold text-gray-950">
-                    Data Led
-                  </h3>
-                  <p className="mt-1 text-xs text-gray-500">
-                    Continuous improvement
-                  </p>
-                </div>
-
-                <div className="rounded-xl bg-gray-50 p-5">
-                  <div className="mb-4 flex h-10 w-10 items-center justify-center rounded-lg bg-purple-100 text-purple-600">
-                    <BarChart3 size={20} />
-                  </div>
-                  <p className="text-xs font-medium text-gray-500">
-                    Reporting
-                  </p>
-                  <h3 className="mt-2 text-2xl font-bold text-gray-950">
-                    Transparent
-                  </h3>
-                  <p className="mt-1 text-xs text-gray-500">
-                    Clear insights
-                  </p>
-                </div>
-
-              </div>
-
-              {/* Strategy Card */}
-              <div className="rounded-xl bg-indigo-600 p-6 text-white">
-                <p className="text-xs font-semibold uppercase tracking-widest text-indigo-200">
-                  Our Approach
-                </p>
-
-                <h3 className="mt-3 text-xl font-bold">
-                  Better Strategy. Better Campaigns. Better Growth.
-                </h3>
-
-                <p className="mt-2 text-sm leading-6 text-indigo-100">
-                  From audience research to campaign optimization,
-                  we focus on every step that contributes to business growth.
-                </p>
-              </div>
-
+              <ul className="divide-y divide-[var(--rc-border)]">
+                {capabilities.map((item) => (
+                  <li key={item.no}>
+                    <Link
+                      to={item.to}
+                      className="group flex items-start gap-5 px-6 py-5 transition-colors hover:bg-[var(--rc-subtle)]"
+                    >
+                      <span className="mt-1 font-[var(--rc-font-mono)] text-xs text-[var(--rc-accent)]">{item.no}</span>
+                      <span className="flex-1">
+                        <span className="block text-[15px] font-semibold text-[var(--rc-ink)]">{item.title}</span>
+                        <span className="mt-1 block text-xs text-[var(--rc-text-muted)]">{item.note}</span>
+                      </span>
+                      <ArrowUpRight className="h-4 w-4 shrink-0 text-[var(--rc-text-muted)] transition-colors group-hover:text-[var(--rc-accent)]" aria-hidden="true" />
+                    </Link>
+                  </li>
+                ))}
+              </ul>
             </div>
-
-            <div className="absolute -bottom-5 -right-4 -z-10 h-40 w-40 rounded-full bg-indigo-100 blur-3xl" />
           </div>
-
-        </div>
-
-      </div>
-
-      {/* Bottom Trust Strip */}
-      <div className="border-t border-gray-100 bg-gray-50">
-        <div className="mx-auto grid max-w-7xl grid-cols-1 gap-6 px-5 py-8 sm:grid-cols-3 sm:px-8 lg:px-10">
-
-          <div className="text-center">
-            <h4 className="font-semibold text-gray-900">
-              Performance Marketing
-            </h4>
-            <p className="mt-1 text-sm text-gray-500">
-              Strategy backed by data
-            </p>
-          </div>
-
-          <div className="border-gray-200 text-center sm:border-x">
-            <h4 className="font-semibold text-gray-900">
-              PPC Campaign Management
-            </h4>
-            <p className="mt-1 text-sm text-gray-500">
-              Smarter advertising solutions
-            </p>
-          </div>
-
-          <div className="text-center">
-            <h4 className="font-semibold text-gray-900">
-              Conversion Optimization
-            </h4>
-            <p className="mt-1 text-sm text-gray-500">
-              Focused on business outcomes
-            </p>
-          </div>
-
         </div>
       </div>
 
+      {/* Bottom discipline strip */}
+      <div className="border-t border-[var(--rc-border)] bg-[var(--rc-subtle)]">
+        <div className="rc-container grid divide-y divide-[var(--rc-border)] sm:grid-cols-3 sm:divide-x sm:divide-y-0">
+          {[
+            { no: "A", title: "Strategy first", text: "Clear scope, priorities, and success measures before we build." },
+            { no: "B", title: "Built to last", text: "Maintainable code and design systems your team can extend." },
+            { no: "C", title: "Transparent reporting", text: "Straightforward updates tied to outcomes, not vanity metrics." },
+          ].map((item) => (
+            <div key={item.no} className="flex gap-4 px-0 py-7 sm:px-8 sm:first:pl-0 sm:last:pr-0">
+              <span className="font-[var(--rc-font-mono)] text-xs text-[var(--rc-accent)]">{item.no}</span>
+              <div>
+                <h2 className="text-base font-semibold text-[var(--rc-ink)]">{item.title}</h2>
+                <p className="mt-1.5 text-sm leading-relaxed text-[var(--rc-text-secondary)]">{item.text}</p>
+              </div>
+            </div>
+          ))}
+        </div>
+      </div>
     </section>
   );
 };

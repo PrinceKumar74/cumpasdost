@@ -3,36 +3,23 @@ import picTwo from '../../../assets/aboutPics/picTwo.png';
 
 const OurStory = () => {
   return (
-    <section className="font-sans py-16 px-4 sm:px-6 lg:px-8">
-      <div className="max-w-7xl mx-auto py-0 lg:py-8">
-        <div className="flex flex-col lg:flex-row items-center gap-12 lg:gap-16">
-          
-          {/* Text Content Section */}
-          <div className="lg:w-1/2 text-[var(--cd-text)]">
-            <p className="inline-block cd-surface rounded-full px-4 py-1 text-sm font-semibold tracking-wider text-[var(--cd-muted)] mb-6">
-              OUR STORY
-            </p>
-            <h1 className="text-4xl md:text-5xl font-bold mb-6 leading-tight">
-              We are an agency that is an expert for more than 5 years
-            </h1>
-            <p className="text-[var(--cd-muted)] mb-6 leading-relaxed">
-              For more than 5 years, we have delivered excellence in technology and marketing. Our expert team blends creativity with strategy to provide impactful solutions that drive business growth and brand success.
-            </p>
-            <p className="text-[var(--cd-muted)] leading-relaxed">
-             Trusted by clients for over 5 years, we provide innovative, reliable, and result-driven services. From startups to enterprises, our solutions empower businesses to scale faster and achieve their true potential.
-            </p>
-            
-          </div>
+    <section className="rc-section border-b border-[var(--rc-border)] bg-[var(--rc-surface)]">
+      <div className="rc-container grid gap-12 lg:grid-cols-12 lg:items-center lg:gap-16">
+        <div className="lg:col-span-6">
+          <p className="rc-eyebrow">Our story</p>
+          <h2 className="rc-display mt-6 text-[clamp(2rem,3.6vw,3rem)]">
+            More than five years of building for the web.
+          </h2>
+          <p className="mt-8 text-[15px] leading-relaxed text-[var(--rc-text-secondary)]">
+            For more than five years, we have delivered work across technology and marketing. Our team combines design thinking with practical engineering to build solutions that support real business growth.
+          </p>
+          <p className="mt-5 text-[15px] leading-relaxed text-[var(--rc-text-secondary)]">
+            From early-stage businesses to established teams, we focus on dependable delivery and long-term value — work that stays maintainable, measurable, and easy to build on.
+          </p>
+        </div>
 
-          {/* Image Section */}
-          <div className="lg:w-1/2">
-            <img 
-              src={picTwo} 
-              alt="Team working on laptops" 
-              className="rounded-2xl shadow-2xl w-full h-auto object-cover border border-black/5"
-            />
-          </div>
-
+        <div className="border border-[var(--rc-border)] bg-[var(--rc-subtle)] p-2 sm:p-3 lg:col-span-6">
+          <img src={picTwo} alt="Team collaborating on a project" className="w-full h-auto object-cover" />
         </div>
       </div>
     </section>

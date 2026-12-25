@@ -1,91 +1,68 @@
 import React from 'react';
-import picFive from '../../../assets/homePics/picFive.png'; 
+import { Link } from 'react-router-dom';
+import { ArrowUpRight } from 'lucide-react';
 
-// Reusable Arrow Icon for navigation buttons
-const ArrowIcon = ({ direction = 'left' }) => (
-  <svg
-    className="w-6 h-6"
-    fill="none"
-    stroke="currentColor"
-    viewBox="0 0 24 24"
-    xmlns="http://www.w3.org/2000/svg"
-  >
-    <path
-      strokeLinecap="round"
-      strokeLinejoin="round"
-      strokeWidth="2"
-      d={direction === 'left' ? 'M10 19l-7-7m0 0l7-7m-7 7h18' : 'M14 5l7 7m0 0l-7 7m7-7H3'}
-    ></path>
-  </svg>
-);
-
-// Main ComponentSeven
 const ComponentSeven = () => {
   return (
-    <section className="font-sans flex items-center justify-center p-8 py-16">
-      <div className="max-w-6xl mx-auto w-full">
-        {/* Header Section */}
-        <div className="text-center md:text-left mb-12">
-          <span className="cd-gradient-text font-bold tracking-wider">
-            JOIN THE REVOLUTION
-          </span>
-          <h1 className="text-4xl md:text-5xl font-bold mt-4 leading-tight text-[var(--cd-text)]">
-            The digital landscape is evolving. Are you ready to evolve with it? Let{" "}
-            <span className="cd-gradient-text">ROOTCODEAI</span> guide you to success.
-          </h1>
+    <section className="rc-section border-t border-[var(--rc-border)] bg-[var(--rc-surface)]">
+      <div className="rc-container">
+        <div className="grid gap-8 border-b border-[var(--rc-border)] pb-12 lg:grid-cols-12 lg:items-end">
+          <div className="lg:col-span-8">
+            <p className="rc-eyebrow">05 / Client perspective</p>
+            <h2 className="rc-display mt-5 text-[clamp(2rem,3.6vw,3rem)]">
+              Built on working relationships, not one-off transactions.
+            </h2>
+          </div>
+          <Link to="/contact" className="rc-btn rc-btn-primary lg:col-span-4 lg:justify-self-end">
+            Talk to our team
+            <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
+          </Link>
         </div>
 
-        {/* Main Content Grid */}
-        <div className="grid grid-cols-1 lg:grid-cols-5 gap-8">
-          
-          {/* Left Column: Testimonial Card */}
-          <div className="lg:col-span-3">
-            <div className="cd-card rounded-2xl p-8 h-full flex flex-col">
-              <p className="text-[var(--cd-muted)] text-lg italic mb-8 flex-grow">
-                “ We are really impressed with the amazing website. I really want to say big thanks to you Ronnen and to all the staff that they were part of our journey. Such a great company to work with and highly recommended to everyone... Thank you so much Ronnen again and again.”
+        <div className="mt-12 grid gap-8 lg:grid-cols-12">
+          {/* Testimonial */}
+          <figure className="flex flex-col justify-between border border-[var(--rc-border)] bg-[var(--rc-paper)] p-8 lg:col-span-7 lg:p-12">
+            <div>
+              <span className="font-[var(--rc-font-mono)] text-4xl leading-none text-[var(--rc-accent)]" aria-hidden="true">“</span>
+              <blockquote className="mt-4 text-lg leading-relaxed text-[var(--rc-ink)] sm:text-xl">
+                We are really impressed with the website. Big thanks to the team for everything they did throughout our journey. A great company to work with and one we would happily recommend.
+              </blockquote>
+            </div>
+            <figcaption className="mt-10 flex items-center gap-4 border-t border-[var(--rc-border)] pt-6">
+              <span className="flex h-11 w-11 items-center justify-center border border-[var(--rc-border-strong)] bg-[var(--rc-surface)] font-[var(--rc-font-mono)] text-xs font-semibold text-[var(--rc-ink)]">
+                GD
+              </span>
+              <span>
+                <span className="block text-sm font-semibold text-[var(--rc-ink)]">Gagan Deep</span>
+                <span className="block text-xs text-[var(--rc-text-muted)]">Founder, Hairlyf</span>
+              </span>
+            </figcaption>
+          </figure>
+
+          {/* Metrics */}
+          <div className="grid gap-8 lg:col-span-5">
+            <div className="flex flex-1 flex-col justify-between border border-[var(--rc-border)] p-8">
+              <span className="font-[var(--rc-font-mono)] text-[11px] uppercase tracking-[0.14em] text-[var(--rc-text-muted)]">
+                Delivery success rate
+              </span>
+              <p className="mt-8 font-[var(--rc-font-display)] text-6xl font-semibold tracking-[-0.04em] text-[var(--rc-ink)]">
+                98<span className="text-[var(--rc-accent)]">%</span>
               </p>
-              <div className="flex justify-between items-center">
-                <div className="flex items-center">
-                  <img 
-                    src={picFive}
-                    alt="Client Name"
-                    className="w-16 h-16 rounded-full mr-4 border-2 border-black/10"
-                  />
-                  <div>
-                    <h4 className="font-bold text-[var(--cd-text)]">Gagan Deep</h4>
-                    <p className="text-[var(--cd-muted)] text-sm">Founder of Hairlyf</p>
-                  </div>
-                </div>
-                <div className="flex items-center space-x-4">
-                  
-                </div>
-              </div>
+              <p className="mt-4 text-sm text-[var(--rc-text-secondary)]">
+                Projects delivered against agreed scope and timelines.
+              </p>
+            </div>
+
+            <div className="border border-[var(--rc-border)] bg-[var(--rc-subtle)] p-8">
+              <span className="font-[var(--rc-font-mono)] text-[11px] uppercase tracking-[0.14em] text-[var(--rc-text-muted)]">
+                Ongoing partnerships
+              </span>
+              <h3 className="mt-5 text-xl font-semibold text-[var(--rc-ink)]">Support that continues after launch</h3>
+              <p className="mt-3 text-sm leading-relaxed text-[var(--rc-text-secondary)]">
+                Clients return to us for new releases, campaigns, and next-phase improvements because the same team understands the work.
+              </p>
             </div>
           </div>
-
-          {/* Right Column: Stats Cards */}
-          <div className="lg:col-span-2 flex flex-col gap-8">
-            {/* Delivery Success Rate Card */}
-            <div className="cd-card rounded-2xl p-8 flex flex-col justify-center h-full overflow-hidden relative">
-              <div className="absolute inset-0 opacity-15 cd-gradient"></div>
-              <div className="relative">
-                <h3 className="text-xl font-semibold mb-2 text-[var(--cd-text)]">Delivery Success Rate</h3>
-                <p className="text-7xl font-bold text-[var(--cd-text)]">98%</p>
-              </div>
-            </div>
-
-            {/* Repeat Customers Card */}
-            <div className="cd-card rounded-2xl p-8 flex flex-col justify-center h-full overflow-hidden relative">
-              <div className="absolute inset-0 opacity-15 bg-[linear-gradient(90deg,var(--cd-accent3),var(--cd-accent2))]"></div>
-              <div className="relative">
-                <h3 className="text-xl font-semibold mb-2 text-[var(--cd-text)]">Repeat Customers</h3>
-                <p className="text-[var(--cd-muted)]">
-                An impressive 99% of our customers return to us time and time again for their floral needs. Whether it's for special occasions, everyday arrangements.
-                </p>
-              </div>
-            </div>
-          </div>
-
         </div>
       </div>
     </section>

@@ -1,129 +1,287 @@
 @import "tailwindcss";
 
+/* ============================================================
+   ROOTCODEAI — Editorial Swiss corporate design system
+   Source: design-system/rootcodeai/MASTER.md (ui-ux-pro-max)
+   ============================================================ */
+
 :root {
-  --cd-bg: #f6f6f7;
-  --cd-surface: rgba(255, 255, 255, 0.72);
-  --cd-card: #ffffff;
-  --cd-text: #0f172a;
-  --cd-muted: #475569;
-  --cd-border: rgba(15, 23, 42, 0.14);
-  --cd-accent: #4f46e5; /* indigo */
-  --cd-accent2: #d946ef; /* fuchsia */
-  --cd-accent3: #06b6d4; /* cyan */
-  --cd-ring: rgba(79, 70, 229, 0.22);
+  --rc-ink: #0f172a;
+  --rc-ink-deep: #020617;
+  --rc-paper: #f8fafc;
+  --rc-surface: #ffffff;
+  --rc-subtle: #f1f5f9;
+  --rc-muted-bg: #e8ecf1;
+  --rc-border: #e2e8f0;
+  --rc-border-strong: #cbd5e1;
+  --rc-text: #0f172a;
+  --rc-text-secondary: #475569;
+  --rc-text-muted: #5b6b80;
+  --rc-accent: #0369a1;
+  --rc-accent-hover: #075985;
+  --rc-accent-soft: #e0f2fe;
+  --rc-success: #047857;
+  --rc-danger: #b91c1c;
+
+  --rc-font-display: "IBM Plex Sans", "Inter", system-ui, sans-serif;
+  --rc-font-body: "Inter", system-ui, sans-serif;
+  --rc-font-mono: "IBM Plex Mono", ui-monospace, monospace;
+
+  --rc-radius: 2px;
+  --rc-duration: 180ms;
+  --rc-ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --rc-container: 1280px;
 }
 
-html,
-body,
-#root {
-  height: 100%;
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 88px;
+  }
+
+  body {
+    margin: 0;
+    background: var(--rc-paper);
+    color: var(--rc-text);
+    font-family: var(--rc-font-body);
+    font-size: 16px;
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+
+  #root {
+    min-height: 100%;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--rc-font-display);
+    letter-spacing: -0.025em;
+    line-height: 1.15;
+    color: var(--rc-text);
+  }
+
+  button, input, textarea, select {
+    font-family: inherit;
+  }
+
+  a {
+    color: var(--rc-accent);
+    text-decoration: none;
+  }
+
+  a:hover {
+    color: var(--rc-accent-hover);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--rc-accent);
+    outline-offset: 3px;
+  }
+
+  ::selection {
+    background: var(--rc-accent-soft);
+    color: var(--rc-ink-deep);
+  }
 }
 
-body {
-  background: var(--cd-bg);
-  color: var(--cd-text);
+/* ---------- Shared layout primitives ---------- */
+
+.rc-container {
+  width: 100%;
+  max-width: var(--rc-container);
+  margin-inline: auto;
+  padding-inline: 20px;
 }
 
-.cd-page {
-  background: var(--cd-bg);
-  color: var(--cd-text);
+@media (min-width: 640px) {
+  .rc-container { padding-inline: 32px; }
 }
 
-.cd-surface {
-  background: var(--cd-surface);
-  border: 1px solid var(--cd-border);
-  backdrop-filter: blur(12px);
+@media (min-width: 1024px) {
+  .rc-container { padding-inline: 48px; }
 }
 
-.cd-card {
-  background: rgba(255, 255, 255, 0.86);
-  border: 1px solid var(--cd-border);
-  border-radius: 16px;
-  box-shadow:
-    0 24px 48px rgba(15, 23, 42, 0.08),
-    0 6px 16px rgba(15, 23, 42, 0.06);
+.rc-section {
+  padding-block: 64px;
 }
 
-.cd-input {
-  background: rgba(255, 255, 255, 0.8);
-  border: 1px solid var(--cd-border);
-  border-radius: 12px;
-  padding: 14px 16px;
+@media (min-width: 1024px) {
+  .rc-section { padding-block: 96px; }
+}
+
+.rc-rule {
+  border-top: 1px solid var(--rc-border);
+}
+
+.rc-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  font-family: var(--rc-font-mono);
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--rc-text-muted);
+}
+
+.rc-eyebrow::before {
+  content: "";
+  display: inline-block;
+  width: 24px;
+  height: 1px;
+  background: var(--rc-accent);
+  flex: none;
+}
+
+.rc-eyebrow-centered::before {
+  display: none;
+}
+
+.rc-display {
+  font-family: var(--rc-font-display);
+  font-weight: 600;
+  letter-spacing: -0.035em;
+  line-height: 1.08;
+  color: var(--rc-text);
+}
+
+.rc-lead {
+  font-size: clamp(16px, 1.3vw, 18px);
+  line-height: 1.7;
+  color: var(--rc-text-secondary);
+  max-width: 65ch;
+}
+
+.rc-card {
+  background: var(--rc-surface);
+  border: 1px solid var(--rc-border);
+  border-radius: var(--rc-radius);
+  box-shadow: none;
+  transition: border-color var(--rc-duration) var(--rc-ease);
+}
+
+.rc-card:hover {
+  border-color: var(--rc-border-strong);
+}
+
+/* ---------- Buttons ---------- */
+
+.rc-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-height: 48px;
+  padding: 12px 24px;
+  border: 1px solid transparent;
+  border-radius: var(--rc-radius);
+  font-family: var(--rc-font-body);
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.2;
+  cursor: pointer;
+  transition: background-color var(--rc-duration) var(--rc-ease),
+              border-color var(--rc-duration) var(--rc-ease),
+              color var(--rc-duration) var(--rc-ease);
+}
+
+.rc-btn-primary {
+  background: var(--rc-ink);
+  color: #ffffff;
+}
+
+.rc-btn-primary:hover {
+  background: var(--rc-accent);
+  color: #ffffff;
+}
+
+.rc-btn-accent {
+  background: var(--rc-accent);
+  color: #ffffff;
+}
+
+.rc-btn-accent:hover {
+  background: var(--rc-accent-hover);
+  color: #ffffff;
+}
+
+.rc-btn-secondary {
+  background: var(--rc-surface);
+  border-color: var(--rc-border-strong);
+  color: var(--rc-text);
+}
+
+.rc-btn-secondary:hover {
+  border-color: var(--rc-ink);
+  color: var(--rc-ink);
+}
+
+.rc-btn svg {
+  transition: transform var(--rc-duration) var(--rc-ease);
+}
+
+.rc-btn:hover svg {
+  transform: translateX(3px);
+}
+
+.rc-btn:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.rc-link-arrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--rc-accent);
+}
+
+.rc-link-arrow svg {
+  transition: transform var(--rc-duration) var(--rc-ease);
+}
+
+.rc-link-arrow:hover svg {
+  transform: translateX(3px);
+}
+
+/* ---------- Inputs ---------- */
+
+.rc-input {
+  display: block;
+  width: 100%;
+  min-height: 48px;
+  background: var(--rc-surface);
+  border: 1px solid var(--rc-border-strong);
+  border-radius: var(--rc-radius);
+  padding: 12px 16px;
+  font-size: 15px;
+  color: var(--rc-text);
   outline: none;
-  transition: box-shadow 160ms ease, border-color 160ms ease, background 160ms ease;
+  transition: border-color var(--rc-duration) var(--rc-ease), box-shadow var(--rc-duration) var(--rc-ease);
 }
 
-.cd-input::placeholder {
-  color: color-mix(in srgb, var(--cd-muted) 70%, transparent);
+.rc-input::placeholder {
+  color: var(--rc-text-muted);
 }
 
-.cd-input:focus {
-  border-color: color-mix(in srgb, var(--cd-accent) 55%, transparent);
-  box-shadow: 0 0 0 6px var(--cd-ring);
-  background: #ffffff;
+.rc-input:hover {
+  border-color: var(--rc-text-muted);
 }
 
-.cd-gradient {
-  background-image: linear-gradient(90deg, var(--cd-accent), var(--cd-accent2));
-}
-
-.cd-gradient-text {
-  background-image: linear-gradient(90deg, var(--cd-accent), var(--cd-accent2));
-  -webkit-background-clip: text;
-  background-clip: text;
-  color: transparent;
-}
-
-@keyframes cd-float {
-  0% {
-    transform: translateY(0);
-  }
-  50% {
-    transform: translateY(-10px);
-  }
-  100% {
-    transform: translateY(0);
-  }
-}
-
-.cd-float {
-  animation: cd-float 7s ease-in-out infinite;
-}
-
-@keyframes cd-marquee {
-  0% {
-    transform: translateX(calc(-1 * var(--cd-track-w)));
-  }
-  100% {
-    transform: translateX(0);
-  }
-}
-
-.cd-card-track {
-  animation: cd-marquee 14s linear infinite;
-  will-change: transform;
-  transform: translate3d(0, 0, 0);
-  transform-box: fill-box;
-  transform-origin: center;
-}
-
-@keyframes cd-rotate360 {
-  to {
-    transform: rotate(360deg);
-  }
-}
-
-.cd-rotate360 {
-  animation: cd-rotate360 18s linear infinite;
-  transform-box: fill-box;
-  transform-origin: center;
-  will-change: transform;
+.rc-input:focus {
+  border-color: var(--rc-accent);
+  box-shadow: 0 0 0 3px rgba(3, 105, 161, 0.22);
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .cd-float,
-  .cd-card-track,
-  .cd-rotate360 {
-    animation: none !important;
+  html { scroll-behavior: auto; }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
   }
 }

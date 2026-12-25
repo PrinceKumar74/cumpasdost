@@ -1,149 +1,114 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { Code, Palette, TrendingUp, ArrowRight, CheckCircle } from 'lucide-react';
+import { Code2, Palette, TrendingUp, ArrowUpRight, Check } from 'lucide-react';
+
+const services = [
+  {
+    id: '01',
+    title: 'Web Development',
+    icon: Code2,
+    description: 'Build powerful, scalable web applications with modern technologies and sound engineering practice.',
+    features: [
+      'Custom Web Applications',
+      'E-commerce Solutions',
+      'API Development & Integration',
+      'Performance Optimization',
+    ],
+    link: '/services/web-development',
+  },
+  {
+    id: '02',
+    title: 'UI/UX Design',
+    icon: Palette,
+    description: 'Create clear, user-centred interfaces that make products easier to use and more effective for your business.',
+    features: [
+      'User Interface Design',
+      'User Experience Research',
+      'Prototyping & Wireframing',
+      'Design System Development',
+    ],
+    link: '/services/ui-ux-design',
+  },
+  {
+    id: '03',
+    title: 'Digital Marketing',
+    icon: TrendingUp,
+    description: 'Grow your brand with data-driven marketing strategies built around measurable commercial results.',
+    features: [
+      'SEO & Content Strategy',
+      'Social Media Marketing',
+      'PPC Campaigns',
+      'Analytics & Reporting',
+    ],
+    link: '/services/digital-marketing',
+  },
+];
 
 const Services = () => {
-  const services = [
-    {
-      id: 1,
-      title: 'Web Development',
-      icon: Code,
-      description: 'Build powerful, scalable web applications with cutting-edge technologies and best practices.',
-      features: [
-        'Custom Web Applications',
-        'E-commerce Solutions',
-        'API Development & Integration',
-        'Performance Optimization'
-      ],
-      link: '/services/web-development',
-      gradient: 'from-blue-600 to-cyan-600'
-    },
-    {
-      id: 2,
-      title: 'UI/UX Design',
-      icon: Palette,
-      description: 'Create stunning, user-centric designs that captivate your audience and drive engagement.',
-      features: [
-        'User Interface Design',
-        'User Experience Research',
-        'Prototyping & Wireframing',
-        'Design System Development'
-      ],
-      link: '/services/ui-ux-design',
-      gradient: 'from-purple-600 to-pink-600'
-    },
-    {
-      id: 3,
-      title: 'Digital Marketing',
-      icon: TrendingUp,
-      description: 'Grow your brand with data-driven marketing strategies that deliver measurable results.',
-      features: [
-        'SEO & Content Strategy',
-        'Social Media Marketing',
-        'PPC Campaigns',
-        'Analytics & Reporting'
-      ],
-      link: '/services/digital-marketing',
-      gradient: 'from-orange-600 to-red-600'
-    }
-  ];
-
   return (
-    <div className="min-h-screen bg-[var(--cd-bg)] text-[var(--cd-text)]">
-      {/* Hero Section */}
-      <section className="relative pt-20 pb-16 px-4 sm:px-6 lg:px-8 overflow-hidden">
-        <div className="absolute inset-0 opacity-70 pointer-events-none">
-          <div className="absolute -top-24 left-1/2 h-[340px] w-[820px] -translate-x-1/2 rounded-full cd-gradient blur-3xl opacity-20"></div>
-          <div className="absolute -bottom-28 left-1/2 h-[320px] w-[720px] -translate-x-1/2 rounded-full bg-[linear-gradient(90deg,var(--cd-accent3),var(--cd-accent2))] blur-3xl opacity-15"></div>
-        </div>
-        
-        <div className="relative max-w-7xl mx-auto text-center">
-          <p className="cd-gradient-text text-sm font-semibold uppercase tracking-wider mb-3">
-            Services
-          </p>
-          <h1 className="text-5xl md:text-6xl font-bold mb-6">
-            Our <span className="cd-gradient-text">Services</span>
+    <div className="bg-[var(--rc-paper)]">
+      <section className="border-b border-[var(--rc-border)] bg-[var(--rc-surface)]">
+        <div className="rc-container py-16 lg:py-24">
+          <p className="rc-eyebrow">Services / Overview</p>
+          <h1 className="rc-display mt-6 max-w-3xl text-[clamp(2.5rem,5vw,4rem)]">
+            Focused capabilities, delivered with care.
           </h1>
-          <p className="text-xl text-[var(--cd-muted)] max-w-3xl mx-auto">
-            Comprehensive digital solutions tailored to elevate your business and achieve your goals
+          <p className="rc-lead mt-6">
+            Three core disciplines that work better together: strategy and design, engineering, and growth.
           </p>
         </div>
       </section>
 
-      {/* Services Grid */}
-      <section className="px-4 sm:px-6 lg:px-8 pb-20">
-        <div className="max-w-7xl mx-auto">
-          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+      <section className="rc-section">
+        <div className="rc-container">
+          <div className="grid gap-8 lg:grid-cols-3">
             {services.map((service) => {
               const Icon = service.icon;
               return (
-                <div
-                  key={service.id}
-                  className="group relative cd-card p-8 transition-all duration-300 hover:-translate-y-1 hover:shadow-2xl"
-                >
-                  {/* Icon with gradient background */}
-                  <div className={`inline-flex p-4 rounded-xl bg-gradient-to-br ${service.gradient} mb-6 group-hover:scale-110 transition-transform duration-300`}>
-                    <Icon className="h-8 w-8 text-white" />
+                <article key={service.id} className="flex flex-col border border-[var(--rc-border)] bg-[var(--rc-surface)] p-8 lg:p-10">
+                  <div className="flex items-center justify-between border-b border-[var(--rc-border)] pb-6">
+                    <Icon className="h-7 w-7 text-[var(--rc-ink)]" strokeWidth={1.5} aria-hidden="true" />
+                    <span className="font-[var(--rc-font-mono)] text-[11px] text-[var(--rc-text-muted)]">{service.id}</span>
                   </div>
 
-                  {/* Title */}
-                  <h3 className="text-2xl font-bold text-[var(--cd-text)] mb-4 group-hover:cd-gradient-text transition-colors">
-                    {service.title}
-                  </h3>
+                  <h2 className="mt-8 text-2xl font-semibold text-[var(--rc-ink)]">{service.title}</h2>
+                  <p className="mt-3 text-sm leading-relaxed text-[var(--rc-text-secondary)]">{service.description}</p>
 
-                  {/* Description */}
-                  <p className="text-[var(--cd-muted)] mb-6 leading-relaxed">
-                    {service.description}
-                  </p>
-
-                  {/* Features List */}
-                  <ul className="space-y-3 mb-8">
-                    {service.features.map((feature, index) => (
-                      <li key={index} className="flex items-start text-[var(--cd-muted)]">
-                        <CheckCircle className="h-5 w-5 text-[var(--cd-accent)] mr-3 mt-0.5 flex-shrink-0" />
-                        <span className="text-sm">{feature}</span>
+                  <ul className="mt-8 flex-1 space-y-3 border-t border-[var(--rc-border)] pt-6">
+                    {service.features.map((feature) => (
+                      <li key={feature} className="flex items-start gap-3 text-sm text-[var(--rc-text-secondary)]">
+                        <Check className="mt-0.5 h-4 w-4 shrink-0 text-[var(--rc-accent)]" aria-hidden="true" />
+                        <span>{feature}</span>
                       </li>
                     ))}
                   </ul>
 
-                  {/* Learn More Link */}
-                  <Link
-                    to={service.link}
-                    className="inline-flex items-center cd-gradient-text font-semibold hover:opacity-80 transition-colors group/link"
-                  >
-                    Learn More
-                    <ArrowRight className="ml-2 h-4 w-4 group-hover/link:translate-x-1 transition-transform" />
+                  <Link to={service.link} className="rc-link-arrow mt-8">
+                    Learn more
+                    <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
                   </Link>
-
-                  {/* Decorative gradient border on hover */}
-                  <div className={`absolute inset-0 rounded-2xl bg-gradient-to-br ${service.gradient} opacity-0 group-hover:opacity-10 transition-opacity duration-300`}></div>
-                </div>
+                </article>
               );
             })}
           </div>
         </div>
       </section>
 
-      {/* CTA Section */}
-      <section className="px-4 sm:px-6 lg:px-8 pb-20">
-        <div className="max-w-4xl mx-auto">
-          <div className="relative cd-card rounded-3xl p-12 text-center overflow-hidden">
-            <div className="absolute inset-0 opacity-15 cd-gradient"></div>
-            <div className="relative z-10">
-              <h2 className="text-3xl md:text-4xl font-bold text-[var(--cd-text)] mb-4">
-                Ready to Get Started?
-              </h2>
-              <p className="text-[var(--cd-muted)] text-lg mb-8">
-                Let's discuss how we can help transform your digital presence
-              </p>
-              <Link
-                to="/contact"
-                className="inline-block cd-gradient text-white px-8 py-4 rounded-full font-semibold hover:opacity-95 transition-colors shadow-lg shadow-indigo-600/15"
-              >
-                Schedule a Consultation
-              </Link>
-            </div>
+      <section className="border-t border-[var(--rc-border)] bg-[var(--rc-ink)] text-white">
+        <div className="rc-container flex flex-col gap-8 py-16 lg:flex-row lg:items-center lg:justify-between">
+          <div>
+            <p className="font-[var(--rc-font-mono)] text-[11px] uppercase tracking-[0.14em] text-[#94a3b8]">Next step</p>
+            <h2 className="mt-4 font-[var(--rc-font-display)] text-3xl font-semibold tracking-[-0.03em] text-white">
+              Not sure where to start?
+            </h2>
+            <p className="mt-3 max-w-xl text-sm leading-relaxed text-[#cbd5e1]">
+              Tell us the outcome you want and we will recommend the right combination of work.
+            </p>
           </div>
+          <Link to="/contact" className="rc-btn rc-btn-accent shrink-0">
+            Schedule a consultation
+            <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
+          </Link>
         </div>
       </section>
     </div>

@@ -1,4 +1,6 @@
 import React from 'react';
+import { Link } from 'react-router-dom';
+import { ArrowUpRight } from 'lucide-react';
 import img1 from '../../../assets/design/gridone.png';
 import img2 from '../../../assets/design/gridtwo.png';
 import img3 from '../../../assets/design/gridthree.png';
@@ -6,103 +8,86 @@ import img4 from '../../../assets/design/gridfour.png';
 import img5 from '../../../assets/design/gridfive.png';
 import img6 from '../../../assets/design/gridsix.png';
 
-// Data for the service cards. This makes it easy to add, remove, or modify services.
 const servicesData = [
   {
+    no: '01',
     title: 'Web Design',
-    description: 'A website is often the first impression of your brand — and we make it a lasting one. We design visually engaging, user-friendly websites tailored to your goals. Whether it\'s a simple landing page or a full-scale e-commerce platform, we handle every design detail to bring your vision to life.',
+    description: 'A website is often the first impression of your brand. We design clear, responsive interfaces tailored to your goals — from focused landing pages to full-scale platforms.',
     imageUrl: img1,
-    altText: 'Person typing on a laptop keyboard, representing web design.',
+    altText: 'Person working on a laptop',
   },
   {
-    title: 'PPT Design',
-    description: 'Whether for clients or internal teams, PowerPoint remains a business essential. Our PPT and Animated PPT design services turn ordinary slides into impactful visual stories. We work closely with you to ensure your message is clear, engaging, and effective.',
+    no: '02',
+    title: 'Presentation Design',
+    description: 'PowerPoint remains a business essential. We turn dense information into structured, legible decks for client pitches and internal communication.',
     imageUrl: img2,
-    altText: 'Laptop screen showing a presentation slide with "Click to add title".',
+    altText: 'Presentation slide on a laptop screen',
   },
   {
-    title: 'Animated Design',
-    description: 'Custom designs, animations, and transitions make your presentation stand out from the first slide to the last. We collaborate with you to create clear, persuasive, and visually striking slides—whether it’s a few pages or a full deck to inform and impress your audience.',
+    no: '03',
+    title: 'Motion & Animated Design',
+    description: 'Purposeful motion and transitions that clarify a story rather than distract from it — built for decks, web, and social channels.',
     imageUrl: img3,
-    altText: 'Hand holding a smartphone displaying a beauty product package design.',
+    altText: 'Mobile product design shown on a phone',
   },
   {
+    no: '04',
     title: 'UI/UX Design',
-    description: 'UI/UX design can make or break your success. Our services focus on creating visually appealing, intuitive interfaces that balance user needs with business goals—whether for an app or a website.',
+    description: 'Research-informed interfaces that balance user needs with commercial objectives, documented with reusable components and clear specifications.',
     imageUrl: img4,
-    altText: 'Paper with UI/UX wireframe sketches on a desk.',
+    altText: 'UI/UX wireframe sketches on paper',
   },
   {
-    title: 'Logo Design',
-    description: 'A logo is the face of your brand—one of the first things people notice and remember. Our logo design service crafts unique, memorable logos that reflect your brand’s vision, values, and audience, ensuring it’s both meaningful and impactful.',
+    no: '05',
+    title: 'Logo & Identity',
+    description: 'Memorable marks and supporting identity systems that reflect your positioning and hold up across every format.',
     imageUrl: img5,
-    altText: 'Hand holding a disposable coffee cup with a creative logo on it.',
+    altText: 'Branded coffee cup showing a logo design',
   },
-   {
-    title: 'Banner Design',
-    description: 'Capture attention and drive clicks with stunning banner designs. We create eye-catching visuals for your website, social media, and advertising campaigns that are optimized for performance and brand consistency.',
+  {
+    no: '06',
+    title: 'Banner & Campaign Design',
+    description: 'Consistent visual assets for websites, advertising, and social campaigns, designed to perform and stay on-brand.',
     imageUrl: img6,
-    altText: 'Tablet computer displaying a fashion website with a large banner.',
+    altText: 'Banner design displayed on a tablet',
   },
 ];
 
-
 export default function ComponentTwo() {
   return (
-    <section className="font-sans">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
-        
-        {/* --- Hero Section --- */}
-        <div className="text-center max-w-4xl mx-auto">
-          <h1 className="text-4xl sm:text-5xl md:text-6xl font-bold tracking-tight mb-4 text-[var(--cd-text)]">
-            Let us Shape Your Story.
-          </h1>
-          <p className="text-lg text-[var(--cd-muted)] mb-8">
-            Get started with our free-of-charge, personalized support. Create your custom design plan with us.
+    <section className="rc-section bg-[var(--rc-paper)]">
+      <div className="rc-container">
+        <div className="border-b border-[var(--rc-border)] pb-12">
+          <p className="rc-eyebrow">Design capabilities</p>
+          <h2 className="rc-display mt-5 max-w-3xl text-[clamp(2rem,3.6vw,3rem)]">
+            Every touchpoint, held to one standard
+          </h2>
+          <p className="rc-lead mt-5">
+            Consistent visual language across your website, presentations, and campaigns — designed as a system, not one-off assets.
           </p>
-          <button className="cd-gradient hover:opacity-95 text-white font-bold py-3 px-8 rounded-lg transition duration-300 shadow-lg shadow-indigo-600/15">
-            Primary Action
-          </button>
         </div>
 
-        {/* --- Services Introduction --- */}
-        <div className="text-center max-w-4xl mx-auto mt-20 mb-12">
-            <span className="text-xs font-semibold cd-surface text-[var(--cd-muted)] py-1 px-3 rounded-full inline-flex items-center mb-4">
-               DIGITAL EXPERIENCE
-            </span>
-            <h2 className="text-3xl sm:text-4xl font-bold text-[var(--cd-text)]">
-                <span className="cd-gradient-text">Elevate</span> your digital presence with engaging, user focused designs that drive interaction.
-            </h2>
-        </div>
-
-        {/* --- Services Cards Section --- */}
-        <div className="space-y-8">
-          {servicesData.map((service, index) => (
-            <div 
-              key={index}
-              className="cd-card overflow-hidden"
-            >
-              <div className="grid grid-cols-1 md:grid-cols-2 items-center">
-                {/* Image Section */}
-                <div className="p-6">
-                   <img 
-                    src={service.imageUrl} 
-                    alt={service.altText} 
-                    className="w-full h-auto object-cover rounded-lg"
-                    onError={(e) => { e.target.onerror = null; e.target.src = 'https://placehold.co/600x400/cccccc/ffffff?text=Image'; }}
-                   />
-                </div>
-
-                {/* Text Content Section */}
-                <div className="p-8 md:p-12">
-                  <h3 className="text-2xl font-bold mb-3 cd-gradient-text">{service.title}</h3>
-                  <p className="text-[var(--cd-muted)] leading-relaxed">{service.description}</p>
-                </div>
+        <div className="mt-12 space-y-6">
+          {servicesData.map((service) => (
+            <article key={service.no} className="grid border border-[var(--rc-border)] bg-[var(--rc-surface)] md:grid-cols-12">
+              <div className="border-b border-[var(--rc-border)] bg-[var(--rc-subtle)] p-4 md:col-span-5 md:border-b-0 md:border-r md:p-6">
+                <img src={service.imageUrl} alt={service.altText} className="h-full w-full object-cover" />
               </div>
-            </div>
+              <div className="flex flex-col justify-center p-8 md:col-span-7 md:p-10">
+                <span className="font-[var(--rc-font-mono)] text-[11px] text-[var(--rc-accent)]">{service.no} / 06</span>
+                <h3 className="mt-4 text-2xl font-semibold text-[var(--rc-ink)]">{service.title}</h3>
+                <p className="mt-3 max-w-2xl text-sm leading-relaxed text-[var(--rc-text-secondary)]">{service.description}</p>
+              </div>
+            </article>
           ))}
         </div>
 
+        <div className="mt-12 border-t border-[var(--rc-border)] pt-8">
+          <Link to="/contact" className="rc-link-arrow">
+            Request a design consultation
+            <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
+          </Link>
+        </div>
       </div>
     </section>
   );

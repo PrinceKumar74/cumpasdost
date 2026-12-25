@@ -4,7 +4,7 @@ import ComponentThree from "./ComponentThree";
 import ComponentFour from "./ComponentFour";
 const Ai = () => {
     return (
-        <div className="w-full bg-[var(--cd-bg)] text-[var(--cd-text)]" >
+        <div className="w-full bg-[var(--rc-paper)] text-[var(--rc-text)]" >
             
            <ComponentOne />
            <ComponentTwo />

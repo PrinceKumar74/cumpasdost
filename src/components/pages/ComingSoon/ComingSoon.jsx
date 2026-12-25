@@ -34,7 +34,7 @@ export default function ComingSoon() {
   const handleSubmit = (e) => {
     e.preventDefault();
     if (/\S+@\S+\.\S+/.test(email)) {
-      setStatus("You're on the list! 🎉");
+      setStatus("You're on the list. We will be in touch when we launch.");
       setEmail("");
     } else {
       setStatus("Please enter a valid email.");
@@ -42,55 +42,50 @@ export default function ComingSoon() {
   };
 
   return (
-    <div className="min-h-screen flex items-center justify-center px-4 py-12 relative overflow-hidden">
-      <div className="pointer-events-none absolute inset-0">
-        <div className="absolute -top-24 left-1/2 h-[360px] w-[860px] -translate-x-1/2 rounded-full cd-gradient blur-3xl opacity-20" />
-        <div className="absolute -bottom-24 left-1/2 h-[320px] w-[720px] -translate-x-1/2 rounded-full bg-[linear-gradient(90deg,var(--cd-accent3),var(--cd-accent2))] blur-3xl opacity-10" />
-      </div>
+    <main className="flex min-h-[70vh] items-center justify-center bg-[var(--rc-paper)] px-4 py-16">
+      <div className="w-full max-w-xl border border-[var(--rc-border)] bg-[var(--rc-surface)] p-8 sm:p-12">
+        <p className="rc-eyebrow">Coming soon</p>
+        <h1 className="rc-display mt-6 text-[clamp(2rem,4vw,3rem)]">We’re launching soon</h1>
+        <p className="rc-lead mt-4">Sign up to get notified when we go live.</p>
 
-      <div className="cd-card p-8 rounded-3xl shadow-lg max-w-lg w-full text-center relative">
-        <p className="cd-gradient-text text-xs font-semibold uppercase tracking-wider mb-3">Coming soon</p>
-        <h1 className="text-3xl font-bold mb-4 text-[var(--cd-text)]">We’re Launching Soon</h1>
-        <p className="text-[var(--cd-muted)] mb-6">Sign up to get notified when we go live.</p>
+        <dl className="mt-10 grid grid-cols-4 divide-x divide-[var(--rc-border)] border-y border-[var(--rc-border)]">
+          {[
+            { label: "Days", value: timeLeft.days },
+            { label: "Hours", value: timeLeft.hours },
+            { label: "Minutes", value: timeLeft.minutes },
+            { label: "Seconds", value: timeLeft.seconds },
+          ].map((item) => (
+            <div key={item.label} className="py-6 text-center">
+              <dt className="font-[var(--rc-font-mono)] text-[11px] uppercase tracking-[0.12em] text-[var(--rc-text-muted)]">
+                {item.label}
+              </dt>
+              <dd className="mt-2 font-[var(--rc-font-display)] text-3xl font-semibold text-[var(--rc-ink)]">
+                {item.value}
+              </dd>
+            </div>
+          ))}
+        </dl>
 
-        <div className="flex justify-center gap-4 mb-6">
-          <div className="flex flex-col items-center">
-            <span className="text-3xl font-bold">{timeLeft.days}</span>
-            <span className="text-sm">Days</span>
+        <form onSubmit={handleSubmit} className="mt-8 flex flex-col gap-3 sm:flex-row">
+          <div className="flex-1">
+            <label htmlFor="notify-email" className="sr-only">Email address</label>
+            <input
+              id="notify-email"
+              type="email"
+              placeholder="Enter your email"
+              value={email}
+              onChange={(e) => setEmail(e.target.value)}
+              className="rc-input"
+              required
+            />
           </div>
-          <div className="flex flex-col items-center">
-            <span className="text-3xl font-bold">{timeLeft.hours}</span>
-            <span className="text-sm">Hours</span>
-          </div>
-          <div className="flex flex-col items-center">
-            <span className="text-3xl font-bold">{timeLeft.minutes}</span>
-            <span className="text-sm">Minutes</span>
-          </div>
-          <div className="flex flex-col items-center">
-            <span className="text-3xl font-bold">{timeLeft.seconds}</span>
-            <span className="text-sm">Seconds</span>
-          </div>
-        </div>
-
-        <form onSubmit={handleSubmit} className="flex flex-col sm:flex-row gap-3 justify-center">
-          <input
-            type="email"
-            placeholder="Enter your email"
-            value={email}
-            onChange={(e) => setEmail(e.target.value)}
-            className="flex-1 cd-input"
-            required
-          />
-          <button
-            type="submit"
-            className="cd-gradient text-white px-5 py-3 rounded-xl hover:opacity-95 transition shadow-lg shadow-indigo-600/15"
-          >
-            Notify Me
+          <button type="submit" className="rc-btn rc-btn-primary shrink-0">
+            Notify me
           </button>
         </form>
 
-        {status && <p className="mt-3 text-sm text-[var(--cd-muted)]">{status}</p>}
+        {status && <p className="mt-4 text-sm text-[var(--rc-text-secondary)]" role="status">{status}</p>}
       </div>
-    </div>
+    </main>
   );
 }
